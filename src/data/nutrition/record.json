@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-17",
+  "updated": "2026-12-05",
   "entries": [
     {
       "id": "first-reported-day",
@@ -33932,6 +33932,12 @@
       "recorded_local_date": "2026-10-13",
       "kind": "reported_food_preferences",
       "summary": "Wants whole fruit that can be bought and finished; dislikes precut fruit and mangos, pineapple is too large. Pomegranate arils are an acceptable exception. Can eat more green kiwis. Likes the navel orange; prefers one red bell pepper. These preferences guide future shopping rather than adding foods to an eaten-day log."
+    },
+    {
+      "id": "holiday-untracked-nov17-dec4",
+      "recorded_local_date": "2026-12-05",
+      "kind": "reported_tracking_gap",
+      "summary": "No food logs were recorded from November 17 through December 4. I was away on holiday during this gap and did not track meals closely. The precise holiday dates and foods are not recorded; I resumed my usual approach on December 5."
     }
   ]
 }

@@ -6,6 +6,7 @@ import RecordDisclosure from "../../../components/RecordDisclosure.astro";
 import record from "../../../data/nutrition/record.json";
 import guide from "../../../data/nutrition/guide.json";
 const guideEntry = record.entries.find((entry) => guide.record_href.endsWith(`#${entry.id}`));
+const holidayGap = record.background?.find((entry) => entry.id === "holiday-untracked-nov17-dec4");
 type Entry = (typeof record.entries)[number];
 type Day = { stamp: string; entries: Entry[] };
 const month = (stamp: string) => new Date(`${stamp.slice(0, 7)}-15T12:00:00Z`).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
@@ -56,6 +57,10 @@ const frontmatter = {
   <NutritionNav current="record" compact />
   <p>A personal eating log. Each calendar date has one place below; open it for foods, estimates and corrections.</p>
   <p><strong>The usual pattern:</strong> yogurt, fruit, nuts and small fish during the day; chicken and rice with avocado, tomatoes, a red pepper and herbs. Actual portions, substitutions, restaurant meals and supplements belong to their eating dates.</p>
+  {holidayGap && <aside class="coverage-summary" id="holiday-gap-notice" aria-label="Food tracking gap">
+    <p><strong>Holiday and tracking gap</strong></p>
+    <p>{holidayGap.summary}</p>
+  </aside>}
   {currentMonth && <aside class="coverage-summary" aria-label="Food log coverage">
     <p class="coverage-period">{date(currentMonth.first)}–{date(currentMonth.last)} {currentMonth.key.slice(0, 4)}</p>
     <p><strong>{loggedDays.length} of {currentMonth.days.length} days logged</strong> · {estimatedDays.length} with calorie estimates</p>
