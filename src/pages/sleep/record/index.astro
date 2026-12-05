@@ -27,7 +27,7 @@ const reportLabels = { restfulness: "Restfulness", daytime_sleepiness: "later-da
 <Post frontmatter={frontmatter}>
   <SleepNav current="record" compact />
   <RecordDisclosure />
-  <p>A personal diary alongside separate Oura and COROS estimates, with {record.entries.length} nights recorded since 13 October 2026. Dates are the <strong>wake-up date</strong>; clock times use <strong>America/Los_Angeles</strong>.</p>
+  <p>A personal diary alongside separate Oura and COROS estimates, with {record.entries.length} nights recorded since 13 October 2026. Dates are the <strong>wake-up date</strong>; clock times use <strong>America/Los_Angeles</strong>, except where original COROS clock labels are explicitly marked as having an unverified UTC offset.</p>
   <p><a href="/sleep/charts/">Explore sleep stages, overnight pulse and nightly trends →</a></p>
   <h2 id="recent-comparison">Recent nights</h2>
   <p>The latest seven recorded nights, newest first. Incomplete recordings and missing provider data stay visible; an omitted date is unrecorded.</p>

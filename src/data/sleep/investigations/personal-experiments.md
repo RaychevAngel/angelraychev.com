@@ -1,13 +1,15 @@
 ---
 title: "Learning from personal experiments"
 description: "How a sleep improvement becomes a repeatable result: baselines, targets, controlled comparisons, functional outcomes and honest uncertainty."
-updated: "2026-11-23"
+updated: "2026-12-05"
 order: 4
 ---
 
 **A convincing result is a useful effect that survives repetition under described conditions.** This page connects the [targets](/sleep/targets/) and [strategy queue](/sleep/research/improvement-strategies/) to a decision: what to change, how to test it and whether to keep it. The first entry is a baseline observation; no personal intervention has yet been validated.
 
 ## The current routine proposal
+
+**December 5 — compare coverage before interpreting the recent period.** Both providers are available again. The notebook retains gaps in Oura recordings and COROS dates with only detected naps. The user reports a dead ring battery during the recent period; its exact cutoff is unspecified. Current Oura and COROS clock labels have different apparent offsets; the diary keeps Oura’s explicit offsets and COROS’s unresolved provider clock. December 5 has **Oura 93 / COROS 81**, with **10h36m30s / 11h48m** estimated main sleep. Actual sleep timing, travel context and morning experience remain unreported. [Diary](/sleep/record/#night-2026-12-05) · [Curves](/sleep/charts/#night-2026-12-05)
 
 **November 23 retrieval — establish coverage before interpreting the short record.** November 22 returned **Oura 39** with **3h17m** estimated sleep in a **10:10–14:16 PST** main episode. Actual sleep timing, travel or time-zone context and morning experience remain unreported. The record asks whether sleep is missing from this window. Earlier detections remain unconfirmed, and COROS access is unavailable. No November 23 main episode or score was returned. [Diary](/sleep/record/#night-2026-11-22) · [Curves](/sleep/charts/#night-2026-11-22)
 

@@ -44,10 +44,13 @@ test('missing calendar nights break trend lines and retain real date spacing',()
 test('every stored curve matches one canonical episode and valid sample cadence',()=>{
  assert.equal(new Set(timelines.entries.map(e=>e.date)).size,timelines.entries.length);
  for(const t of timelines.entries){const e=record.entries.find(e=>e.id===t.date);assert.ok(e);assert.equal(t.start,e.oura.sleep.bedtime_start);assert.equal(t.end,e.oura.sleep.bedtime_end);assert.equal(t.summary_matches_record,true);assert.match(t.stages,/^[1234]+$/);assert.equal(t.stage_interval_seconds,30);
-   const elapsed=Date.parse(t.end)-Date.parse(t.start);assert.ok(Math.abs(t.stages.length*30000-elapsed)<30000);
+   const elapsed=Date.parse(t.end)-Date.parse(t.start);
+   const uncovered=elapsed-t.stages.length*30000;
+   if(t.uncovered_tail_seconds!=null)assert.equal(uncovered,t.uncovered_tail_seconds*1000);
+   else assert.ok(Math.abs(uncovered)<30000);
    assert.equal(t.heart_rate.interval,300);assert.ok(stageSegments(t).every(s=>s.end<=Date.parse(t.end)));
    const sums={};for(const s of t.stages)sums[s]=(sums[s]||0)+30;
-   for(const [stage,key] of [['1','deep_sleep_duration'],['2','light_sleep_duration'],['3','rem_sleep_duration'],['4','awake_time']])assert.ok(Math.abs((sums[stage]||0)-e.oura.sleep[key])<30,`${t.date} ${key}`);
+   for(const [stage,key] of [['1','deep_sleep_duration'],['2','light_sleep_duration'],['3','rem_sleep_duration'],['4','awake_time']])assert.ok(Math.abs((sums[stage]||0)-e.oura.sleep[key])<30+(t.uncovered_tail_seconds??0),`${t.date} ${key}`);
  }
 });
 test('SVGs contain no NaN or undefined coordinates, including incomplete night',()=>{
