@@ -1,6 +1,6 @@
 ---
 title: "Sleep performance"
-updated: "2026-12-05"
+updated: "2026-12-06"
 ---
 
 ## The target has to survive scrutiny
@@ -16,6 +16,8 @@ A fixed wake time is not the initial goal. Clock timing, regularity and alignmen
 <span id="what-the-first-two-observations-show"></span>
 
 ## What the observations show
+
+**December 6 — Oura holds at 93, with timing at 96.** Oura estimated **10h10m30s asleep** in **00:07–11:33 PST**, and COROS **10h49m**, score **79**. The user confirms the approximate Oura window fits. HRV rose to **52 / 54 ms**. Morning experience remains unreported. [Diary](/sleep/record/#night-2026-12-06) · [Curves](/sleep/charts/#night-2026-12-06)
 
 **December 5 retrieval — gaps filled, provider differences retained.** COROS access is restored, including November 21–22. Records now run through December 5. Today Oura returned **93** and **10h36m30s** estimated main sleep, while COROS returned **81** and **11h48m**. Oura’s native window is **23:53–12:06 PST**; COROS clock labels are **02:42–15:06**, with their UTC offset unverified. Several earlier dates have missing Oura main episodes or only COROS nap detections. The user reports that the ring battery died, with its exact cutoff unspecified. No individual-night subjective account has been supplied. [Latest diary](/sleep/record/#night-2026-12-05) · [Curves](/sleep/charts/#night-2026-12-05)
 
