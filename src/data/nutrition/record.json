@@ -35717,8 +35717,8 @@
         {
           "name": "L-theanine",
           "status": "reported_taken",
-          "amount": null,
-          "unit": "dose unreported"
+          "amount": 100,
+          "unit": "mg"
         }
       ],
       "leftovers": [],
@@ -36444,10 +36444,10 @@
           }
         ],
         "scenario_note": "Selected portion/recipe scenarios span approximately 3,039–3,449 kcal. It is not a confidence interval and does not cover every uncertainty. ",
-        "source_note": "Reported counts and volumes, with saved portion estimates and USDA comparators for brewed coffee and black pepper. L-theanine dose unspecified.",
-        "version": 1,
+        "source_note": "Reported counts and volumes, with saved portion estimates and USDA comparators for brewed coffee and black pepper. User confirmed 100 mg of L-theanine.",
+        "version": 2,
         "reviewed_date": "2026-12-08",
-        "revision_note": "Recorded the December 7 food report."
+        "revision_note": "Confirmed 100 mg of L-theanine."
       }
     }
   ],
