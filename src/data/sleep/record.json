@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "entries": [
     {
       "id": "2026-10-13",
@@ -7805,6 +7805,201 @@
         "oura": "available"
       },
       "provider_status": {}
+    },
+    {
+      "id": "2026-12-07",
+      "wake_date": "2026-12-07",
+      "timezone": "America/Los_Angeles",
+      "date_basis": "Provider wake-up date. Oura episode timestamps use PST.",
+      "status": "Oura 90. Main episode 01:57–11:14 PST. COROS access unavailable.",
+      "retrieved_at": "2026-12-08T22:35:14.882067+00:00",
+      "provider_retrieved_at": {
+        "oura": "2026-12-08T22:35:14.882067+00:00"
+      },
+      "oura": {
+        "model": "Oura Ring 5",
+        "hardware_type": "or5",
+        "firmware_version": "2.2.2",
+        "algorithm_version": "v2",
+        "score_eligible": true,
+        "sleep": {
+          "average_breath": 12.625,
+          "average_heart_rate": 53.875,
+          "average_hrv": 50,
+          "awake_time": 1830,
+          "bedtime_end": "2026-12-07T11:14:32.000-08:00",
+          "bedtime_start": "2026-12-07T01:57:32.000-08:00",
+          "day": "2026-12-07",
+          "deep_sleep_duration": 7110,
+          "efficiency": 95,
+          "latency": 510,
+          "light_sleep_duration": 17670,
+          "lowest_heart_rate": 50,
+          "rem_sleep_duration": 6810,
+          "time_in_bed": 33420,
+          "total_sleep_duration": 31590,
+          "type": "long_sleep"
+        },
+        "score": 90,
+        "contributors": {
+          "deep_sleep": 97,
+          "efficiency": 100,
+          "latency": 81,
+          "rem_sleep": 92,
+          "restfulness": 90,
+          "timing": 65,
+          "total_sleep": 95
+        },
+        "readiness_score": 85,
+        "temperature_deviation_c": 0.05,
+        "spo2_average_percent": 96.364,
+        "breathing_disturbance_index": 0,
+        "additional_sleep_episodes": [
+          {
+            "average_breath": null,
+            "average_heart_rate": null,
+            "average_hrv": null,
+            "awake_time": 900,
+            "bedtime_end": "2026-12-07T00:54:32.000-08:00",
+            "bedtime_start": "2026-12-07T00:39:02.000-08:00",
+            "day": "2026-12-07",
+            "deep_sleep_duration": 0,
+            "efficiency": 3,
+            "latency": 0,
+            "light_sleep_duration": 30,
+            "lowest_heart_rate": null,
+            "rem_sleep_duration": 0,
+            "sleep_algorithm_version": "v2",
+            "time_in_bed": 930,
+            "total_sleep_duration": 30,
+            "type": "sleep",
+            "confirmation": "Unconfirmed. The user has not reported actual sleep during this detection."
+          }
+        ],
+        "source": "Authenticated Oura API V2 with December 7–9 date filters and pagination exhausted. Main long_sleep episode selected for 2026-12-07; additional detections retained separately."
+      },
+      "coros": null,
+      "self_report": {
+        "restfulness": null,
+        "morning_sleepiness": null,
+        "daytime_sleepiness": null,
+        "dream_recall": null,
+        "caffeine_mg_and_time": null,
+        "alcohol_and_time": null,
+        "naps": null,
+        "intended_bedtime": null,
+        "environment": null,
+        "stress": null,
+        "breathing_exercise": null,
+        "hydration_and_bathroom": null,
+        "illness": null
+      },
+      "story": [],
+      "plans": [],
+      "corrections": [],
+      "context": [],
+      "interpretation": [
+        "Oura returned score 90, down from 93, with 8h46m30s estimated asleep and 30m30s awake in a 01:57:32–11:14:32 PST main episode.",
+        "The recorded episode began 1h50m32s later than December 6. Oura timing fell from 96 to 65, while the efficiency contributor reached 100. Estimated sleep efficiency was 95%, with awake time still present.",
+        "Oura estimated 1h58m30s deep sleep, 1h53m30s REM and 4h54m30s light sleep. HRV was 50 ms and average sleeping pulse 53.875 bpm.",
+        "A separate 00:39:02–00:54:32 detection estimated 30 seconds asleep. The user has not confirmed actual sleep during that interval."
+      ],
+      "next_focus": [],
+      "next_focus_references": [],
+      "provider_availability": {
+        "oura": "available",
+        "coros": "unavailable"
+      },
+      "provider_status": {
+        "coros": "COROS connector access is unavailable for this retrieval. No new COROS data could be requested."
+      }
+    },
+    {
+      "id": "2026-12-08",
+      "wake_date": "2026-12-08",
+      "timezone": "America/Los_Angeles",
+      "date_basis": "Provider wake-up date. Oura episode timestamps use PST.",
+      "status": "Oura 87. Main episode 01:27–10:48 PST. COROS access unavailable.",
+      "retrieved_at": "2026-12-08T22:35:14.882067+00:00",
+      "provider_retrieved_at": {
+        "oura": "2026-12-08T22:35:14.882067+00:00"
+      },
+      "oura": {
+        "model": "Oura Ring 5",
+        "hardware_type": "or5",
+        "firmware_version": "2.2.2",
+        "algorithm_version": "v2",
+        "score_eligible": true,
+        "sleep": {
+          "average_breath": 13.0,
+          "average_heart_rate": 56.75,
+          "average_hrv": 36,
+          "awake_time": 3090,
+          "bedtime_end": "2026-12-08T10:48:02.000-08:00",
+          "bedtime_start": "2026-12-08T01:27:32.000-08:00",
+          "day": "2026-12-08",
+          "deep_sleep_duration": 7230,
+          "efficiency": 91,
+          "latency": 1230,
+          "light_sleep_duration": 18690,
+          "lowest_heart_rate": 50,
+          "rem_sleep_duration": 4620,
+          "time_in_bed": 33630,
+          "total_sleep_duration": 30540,
+          "type": "long_sleep"
+        },
+        "score": 87,
+        "contributors": {
+          "deep_sleep": 97,
+          "efficiency": 96,
+          "latency": 83,
+          "rem_sleep": 62,
+          "restfulness": 93,
+          "timing": 76,
+          "total_sleep": 91
+        },
+        "readiness_score": 75,
+        "temperature_deviation_c": 0.32,
+        "spo2_average_percent": 94.098,
+        "breathing_disturbance_index": 0,
+        "additional_sleep_episodes": [],
+        "source": "Authenticated Oura API V2 with December 7–9 date filters and pagination exhausted. Main long_sleep episode selected for 2026-12-08; additional detections retained separately."
+      },
+      "coros": null,
+      "self_report": {
+        "restfulness": null,
+        "morning_sleepiness": null,
+        "daytime_sleepiness": null,
+        "dream_recall": null,
+        "caffeine_mg_and_time": null,
+        "alcohol_and_time": null,
+        "naps": null,
+        "intended_bedtime": null,
+        "environment": null,
+        "stress": null,
+        "breathing_exercise": null,
+        "hydration_and_bathroom": null,
+        "illness": null
+      },
+      "story": [],
+      "plans": [],
+      "corrections": [],
+      "context": [],
+      "interpretation": [
+        "Oura returned score 87, down from 90, with 8h29m estimated asleep and 51m30s awake in a 01:27:32–10:48:02 PST main episode.",
+        "The episode began 30 minutes earlier than December 7. Timing rose from 65 to 76, but estimated REM fell from 1h53m30s to 1h17m. The REM contributor fell from 92 to 62.",
+        "Oura estimated 2h00m30s deep sleep and 5h11m30s light sleep. HRV fell from 50 to 36 ms and average sleeping pulse rose from 53.875 to 56.75 bpm. These changes have no reported cause.",
+        "Readiness fell from 85 to 75 and temperature deviation was +0.32°C. The user has not supplied sleep quality, morning experience or evening conditions."
+      ],
+      "next_focus": [],
+      "next_focus_references": [],
+      "provider_availability": {
+        "oura": "available",
+        "coros": "unavailable"
+      },
+      "provider_status": {
+        "coros": "COROS connector access is unavailable for this retrieval. No new COROS data could be requested."
+      }
     }
   ],
   "milestone_assessments": [
