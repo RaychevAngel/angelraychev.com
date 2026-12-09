@@ -1,6 +1,6 @@
 ---
 title: "Sleep performance"
-updated: "2026-12-08"
+updated: "2026-12-09"
 ---
 
 ## The target has to survive scrutiny
@@ -16,6 +16,8 @@ A fixed wake time is not the initial goal. Clock timing, regularity and alignmen
 <span id="what-the-first-two-observations-show"></span>
 
 ## What the observations show
+
+**December 9 — scores rise while HRV falls further.** Oura returned **90 / 8h42m estimated asleep** and COROS **83 / 9h17m**. Oura’s main window was **01:08–11:05 PST**, with timing **89** and estimated REM **1h58m**. HRV fell to **33 / 34 ms**, with COROS grading it Below normal. The user confirms staying in bed awake after waking. Exact waking and out-of-bed times and morning alertness remain unreported. [Diary](/sleep/record/#night-2026-12-09) · [Curves](/sleep/charts/#night-2026-12-09)
 
 **December 7–8 — two later recorded windows, with lower HRV today.** Oura returned **90 / 8h46m30s asleep** on December 7 and **87 / 8h29m** on December 8. The windows were **01:58–11:15** and **01:28–10:48 PST**. Timing rose **65 → 76**, while estimated REM fell **1h53m30s → 1h17m** and HRV **50 → 36 ms**. Morning experience and evening context are unreported. Restored COROS data returns **82 / 9h07m asleep** on December 7 and **77 / 8h47m** today. Its HRV fell **48 → 38 ms**, with today graded Below normal. [December 7](/sleep/record/#night-2026-12-07) · [December 8](/sleep/record/#night-2026-12-08) · [Curves](/sleep/charts/#night-2026-12-08)
 

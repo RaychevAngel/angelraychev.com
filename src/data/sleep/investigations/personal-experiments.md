@@ -1,13 +1,15 @@
 ---
 title: "Learning from personal experiments"
 description: "How a sleep improvement becomes a repeatable result: baselines, targets, controlled comparisons, functional outcomes and honest uncertainty."
-updated: "2026-12-08"
+updated: "2026-12-09"
 order: 4
 ---
 
 **A convincing result is a useful effect that survives repetition under described conditions.** This page connects the [targets](/sleep/targets/) and [strategy queue](/sleep/research/improvement-strategies/) to a decision: what to change, how to test it and whether to keep it. The first entry is a baseline observation; no personal intervention has yet been validated.
 
 ## The current routine proposal
+
+**December 9 — separate sleep grading from the cardiac trend.** Scores improved to **Oura 90 / COROS 83** while overnight HRV fell again to **33 / 34 ms**. Oura’s window began about 19 minutes earlier than yesterday, with timing **89**. The user confirms time spent awake in bed after waking; exact clock times, morning alertness and evening conditions remain unreported. [Diary](/sleep/record/#night-2026-12-09) · [Curves](/sleep/charts/#night-2026-12-09)
 
 **December 8 — compare the new measurements with how the night felt.** Today’s Oura main window began 30 minutes earlier than yesterday, with **87** and **8h29m** estimated sleep. Timing improved to **76**, while HRV fell to **36 ms** and estimated REM to **1h17m**. No subjective outcome or change in routine has been reported. Restored COROS data returns **77 / 8h47m asleep** today, with HRV **38 ms**, graded Below normal. [Diary](/sleep/record/#night-2026-12-08) · [Curves](/sleep/charts/#night-2026-12-08)
 
