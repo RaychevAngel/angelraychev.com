@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "entries": [
     {
       "id": "first-reported-day",
@@ -36448,6 +36448,909 @@
         "version": 2,
         "reviewed_date": "2026-12-08",
         "revision_note": "Confirmed 100 mg of L-theanine."
+      }
+    },
+    {
+      "id": "december-8",
+      "title": "December 8: Chicken, eggs, yogurt, coffee and beetroot juice",
+      "kind": "food_report",
+      "food_date": "2026-12-08",
+      "recorded_local_date": "2026-12-09",
+      "date_status": "user_relative_date_resolved",
+      "summary": "Bananas, grapefruit, orange, raspberries, tomatoes, red bell pepper and avocado. Coffee with honey and beetroot juice. A tub of yogurt with oats, cacao and maca, plus walnuts and almonds. Rice, half a chicken, five eggs, black pepper, turmeric, ginger and sardines.",
+      "items_reported_eaten": [
+        {
+          "name": "Bananas",
+          "amount": 2,
+          "unit": "fruit",
+          "portion_status": "Estimated 118 g edible weight per medium banana.",
+          "food_id": "banana"
+        },
+        {
+          "name": "Grapefruit",
+          "amount": 1,
+          "unit": "fruit",
+          "portion_status": "One medium grapefruit assumed.",
+          "food_id": "grapefruit_raw_all_colors"
+        },
+        {
+          "name": "Orange",
+          "amount": 1,
+          "unit": "fruit",
+          "portion_status": "One medium orange assumed.",
+          "food_id": "orange"
+        },
+        {
+          "name": "Raspberries",
+          "amount": 6,
+          "unit": "oz",
+          "portion_status": "Six ounces reported, represented by the saved 170 g pack.",
+          "food_id": "raspberries"
+        },
+        {
+          "name": "Cherry tomatoes",
+          "amount": 1,
+          "unit": "pack",
+          "portion_status": "Used the usual 340 g pack as an estimate.",
+          "food_id": "tjs_cherry_tomatoes_on_vine"
+        },
+        {
+          "name": "Red bell pepper",
+          "amount": 1,
+          "unit": "pepper",
+          "portion_status": "Used 150 g edible weight for one pepper.",
+          "food_id": "sunset_red_bell_pepper"
+        },
+        {
+          "name": "Avocado",
+          "amount": 1,
+          "unit": "fruit",
+          "portion_status": "Used 150 g of edible flesh for one avocado.",
+          "food_id": "bravocado_avocado"
+        },
+        {
+          "name": "Coffee",
+          "amount": 16,
+          "unit": "fl oz",
+          "portion_status": "Sixteen US fluid ounces. The regular brewed coffee comparator gives about 190 mg of caffeine. Actual strength was unspecified.",
+          "food_id": "brewed_coffee_generic"
+        },
+        {
+          "name": "Honey",
+          "amount": 2,
+          "unit": "tbsp",
+          "portion_status": "Two level tablespoons estimated at 42 g total.",
+          "food_id": "honey_generic"
+        },
+        {
+          "name": "Beetroot juice",
+          "amount": 8,
+          "unit": "fl oz",
+          "portion_status": "Eight US fluid ounces, about 237 mL. Used a Lakewood label comparator. Brand and nitrate content were unspecified.",
+          "food_id": "bottled_beet_juice_lakewood_comparator"
+        },
+        {
+          "name": "Plain yogurt",
+          "amount": 1,
+          "unit": "tub",
+          "portion_status": "One full tub reported. Used the usual 907 g Trader Joe’s plain 1% yogurt as an estimate.",
+          "food_id": "tjs_plain_lowfat_fortified_yogurt"
+        },
+        {
+          "name": "Rolled oats",
+          "amount": 4,
+          "unit": "tbsp",
+          "portion_status": "Four level tablespoons estimated at 20 g dry oats.",
+          "food_id": "plain_rolled_oats_365_comparator"
+        },
+        {
+          "name": "Cacao powder",
+          "amount": 1,
+          "unit": "tbsp",
+          "portion_status": "One tablespoon estimated at 6 g and about 20 mg of caffeine using a Navitas comparator. Brand was unspecified.",
+          "food_id": "unsweetened_cacao_navitas_comparator"
+        },
+        {
+          "name": "Maca powder",
+          "amount": 1,
+          "unit": "tbsp",
+          "portion_status": "One tablespoon was reported. The Navitas label gives 5 g per teaspoon, implying about 15 g per tablespoon for that product. Actual powder and spoon weight are unknown.",
+          "food_id": "gelatinized_maca_navitas_comparator"
+        },
+        {
+          "name": "Walnuts",
+          "amount": 8,
+          "unit": "halves",
+          "portion_status": "Estimated 2 g per half, about 16 g total.",
+          "food_id": "english_walnuts"
+        },
+        {
+          "name": "Almonds",
+          "amount": 20,
+          "unit": "almonds",
+          "portion_status": "Used the usual 1.2 g per almond, about 24 g.",
+          "food_id": "tjs_raw_almonds"
+        },
+        {
+          "name": "Rice",
+          "amount": 1,
+          "unit": "pouch",
+          "portion_status": "Used the usual 283 g Trader Joe’s jasmine rice pouch.",
+          "food_id": "tjs_jasmine_rice"
+        },
+        {
+          "name": "Rotisserie chicken",
+          "amount": 0.5,
+          "unit": "chicken",
+          "portion_status": "Half a chicken reported. The estimate uses 299 g edible meat and skin, with a 250–400 g portion range. Skin and weight were unspecified.",
+          "food_id": "rotisserie_chicken_meat_skin_generic"
+        },
+        {
+          "name": "Eggs",
+          "amount": 5,
+          "unit": "eggs",
+          "portion_status": "Five eggs reported. Large size assumed. Cooking method and added fat were unspecified.",
+          "food_id": "whole_egg_preparation_unspecified"
+        },
+        {
+          "name": "Ground black pepper",
+          "amount": 0.5,
+          "unit": "tsp",
+          "portion_status": "Half a level teaspoon estimated at 1.15 g.",
+          "food_id": "ground_black_pepper_generic"
+        },
+        {
+          "name": "Ground turmeric",
+          "amount": 0.5,
+          "unit": "tsp",
+          "portion_status": "Half a level teaspoon estimated at 1.5 g.",
+          "food_id": "ground_turmeric_generic"
+        },
+        {
+          "name": "Ground ginger",
+          "amount": 0.5,
+          "unit": "tsp",
+          "portion_status": "Half a level teaspoon estimated at 0.9 g.",
+          "food_id": "ground_ginger_generic"
+        },
+        {
+          "name": "Sardines",
+          "amount": null,
+          "unit": "can",
+          "portion_status": "Amount and brand were unspecified. Used one drained 85 g can of the last photographed Trader Joe’s sardines as an estimate.",
+          "food_id": "tjs_sardines_olive_oil_smoke_photo_nov6"
+        }
+      ],
+      "context": [],
+      "supplements": [
+        {
+          "name": "Vitamin D3",
+          "status": "reported_taken",
+          "amount": 25,
+          "unit": "µg (usual dose assumed)"
+        },
+        {
+          "name": "L-theanine",
+          "status": "reported_taken",
+          "amount": 200,
+          "unit": "mg"
+        }
+      ],
+      "leftovers": [],
+      "purchases": [],
+      "plans": [],
+      "coverage": "One daily food report. Product identities and edible amounts use the estimates shown below.",
+      "date_note": "Reported as yesterday on December 9, Pacific time.",
+      "corrections": [],
+      "record_scope": "reported_consumption",
+      "nutrition": {
+        "summary": {
+          "energy_kcal": 3542.188688177521,
+          "protein_g": 213.45803392263653,
+          "carbohydrate_g": 385.2417424825105,
+          "fat_g": 130.73067546218488
+        },
+        "foods": [
+          {
+            "name": "Banana",
+            "grams": 236.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Estimated 118 g edible weight per medium banana."
+          },
+          {
+            "name": "Grapefruit, raw; all-color generic comparator",
+            "grams": 256.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "One medium grapefruit assumed."
+          },
+          {
+            "name": "Navel orange",
+            "grams": 140.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "One medium orange assumed."
+          },
+          {
+            "name": "Raspberries",
+            "grams": 170.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Six ounces reported, represented by the saved 170 g pack."
+          },
+          {
+            "name": "Cherry tomatoes on the vine, raw",
+            "grams": 340.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Used the usual 340 g pack as an estimate."
+          },
+          {
+            "name": "Red bell pepper, raw",
+            "grams": 150.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Used 150 g edible weight for one pepper."
+          },
+          {
+            "name": "Avocado edible flesh",
+            "grams": 150.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Used 150 g of edible flesh for one avocado."
+          },
+          {
+            "name": "Brewed coffee",
+            "grams": 474.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Sixteen US fluid ounces. The regular brewed coffee comparator gives about 190 mg of caffeine. Actual strength was unspecified."
+          },
+          {
+            "name": "Honey",
+            "grams": 42.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Two level tablespoons estimated at 42 g total."
+          },
+          {
+            "name": "Bottled beetroot juice",
+            "grams": 236.5882365,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Eight US fluid ounces, about 237 mL. Used a Lakewood label comparator. Brand and nitrate content were unspecified."
+          },
+          {
+            "name": "Organic plain lowfat yogurt, 1% milkfat, vitamin D added",
+            "grams": 907.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "One full tub reported. Used the usual 907 g Trader Joe’s plain 1% yogurt as an estimate."
+          },
+          {
+            "name": "Dry rolled oats",
+            "grams": 20.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Four level tablespoons estimated at 20 g dry oats."
+          },
+          {
+            "name": "Unsweetened cacao powder",
+            "grams": 6.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "One tablespoon estimated at 6 g and about 20 mg of caffeine using a Navitas comparator. Brand was unspecified."
+          },
+          {
+            "name": "Gelatinized maca powder",
+            "grams": 15.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "One tablespoon was reported. The Navitas label gives 5 g per teaspoon, implying about 15 g per tablespoon for that product. Actual powder and spoon weight are unknown."
+          },
+          {
+            "name": "Raw English walnuts",
+            "grams": 16.2,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Estimated 2 g per half, about 16 g total."
+          },
+          {
+            "name": "Organic raw almonds",
+            "grams": 24.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Used the usual 1.2 g per almond, about 24 g."
+          },
+          {
+            "name": "Organic jasmine white rice frozen",
+            "grams": 283.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Used the usual 283 g Trader Joe’s jasmine rice pouch."
+          },
+          {
+            "name": "Rotisserie chicken, meat and skin estimate",
+            "grams": 299.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Half a chicken reported. The estimate uses 299 g edible meat and skin, with a 250–400 g portion range. Skin and weight were unspecified."
+          },
+          {
+            "name": "Egg, preparation unspecified; large whole-egg comparator",
+            "grams": 250.0,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Five eggs reported. Large size assumed. Cooking method and added fat were unspecified."
+          },
+          {
+            "name": "Ground black pepper",
+            "grams": 1.15,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Half a level teaspoon estimated at 1.15 g."
+          },
+          {
+            "name": "Ground turmeric",
+            "grams": 1.5,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Half a level teaspoon estimated at 1.5 g."
+          },
+          {
+            "name": "Ground ginger",
+            "grams": 0.9,
+            "quantity_status": "reported_portion_with_catalog_estimate",
+            "notes": "Half a level teaspoon estimated at 0.9 g."
+          },
+          {
+            "name": "Wild caught sardines in olive oil with smoke flavor, drained",
+            "grams": 85.0,
+            "quantity_status": "estimated",
+            "notes": "Amount and brand were unspecified. Used one drained 85 g can of the last photographed Trader Joe’s sardines as an estimate."
+          }
+        ],
+        "nutrients": [
+          {
+            "id": "energy_kcal",
+            "name": "Calories",
+            "unit": "kcal",
+            "category": "macronutrients",
+            "food_total": 3542.188688177521,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 3542.188688177521
+          },
+          {
+            "id": "protein_g",
+            "name": "Protein",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 213.45803392263653,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 213.45803392263653
+          },
+          {
+            "id": "carbohydrate_g",
+            "name": "Carbohydrate",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 385.2417424825105,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 385.2417424825105
+          },
+          {
+            "id": "fat_g",
+            "name": "Total fat",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 130.73067546218488,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 130.73067546218488
+          },
+          {
+            "id": "fiber_g",
+            "name": "Dietary fiber",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 55.689890066071435,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 16,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 55.689890066071435
+          },
+          {
+            "id": "saturated_fat_g",
+            "name": "Saturated fat",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 32.573557974789914,
+            "known_food_count": 22,
+            "food_count": 23,
+            "partial_food_count": 14,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 32.573557974789914
+          },
+          {
+            "id": "total_sugars_g",
+            "name": "Total sugars",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 192.89231629096636,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 192.89231629096636
+          },
+          {
+            "id": "added_sugars_g",
+            "name": "Added sugars",
+            "unit": "g",
+            "category": "macronutrients",
+            "food_total": 34.4904,
+            "known_food_count": 15,
+            "food_count": 23,
+            "partial_food_count": 4,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 34.4904
+          },
+          {
+            "id": "vitamin_a_mcg_rae",
+            "name": "Vitamin A",
+            "unit": "µg RAE",
+            "category": "vitamins",
+            "food_total": 1204.8305,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 1204.8305
+          },
+          {
+            "id": "vitamin_c_mg",
+            "name": "Vitamin C",
+            "unit": "mg",
+            "category": "vitamins",
+            "food_total": 505.57145886875,
+            "known_food_count": 21,
+            "food_count": 23,
+            "partial_food_count": 16,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 505.57145886875
+          },
+          {
+            "id": "vitamin_d_mcg",
+            "name": "Vitamin D",
+            "unit": "µg",
+            "category": "vitamins",
+            "food_total": 16.33705882352941,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 16,
+            "logged_supplement_total": 25.0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 41.33705882352941
+          },
+          {
+            "id": "vitamin_e_mg",
+            "name": "Vitamin E",
+            "unit": "mg α-tocopherol",
+            "category": "vitamins",
+            "food_total": 19.866809999999997,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 19.866809999999997
+          },
+          {
+            "id": "vitamin_k_mcg",
+            "name": "Vitamin K1 phylloquinone",
+            "unit": "µg",
+            "category": "vitamins",
+            "food_total": 93.44215,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 93.44215
+          },
+          {
+            "id": "thiamin_mg",
+            "name": "Vitamin B1 thiamin",
+            "unit": "mg",
+            "category": "vitamins",
+            "food_total": 1.636278,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 1.636278
+          },
+          {
+            "id": "riboflavin_mg",
+            "name": "Vitamin B2 riboflavin",
+            "unit": "mg",
+            "category": "vitamins",
+            "food_total": 5.094099999999999,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 5.094099999999999
+          },
+          {
+            "id": "niacin_mg",
+            "name": "Vitamin B3 niacin",
+            "unit": "mg niacin",
+            "category": "vitamins",
+            "food_total": 40.1285145,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 40.1285145
+          },
+          {
+            "id": "pantothenic_acid_mg",
+            "name": "Vitamin B5 pantothenic acid",
+            "unit": "mg",
+            "category": "vitamins",
+            "food_total": 20.380941499999995,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 20.380941499999995
+          },
+          {
+            "id": "vitamin_b6_mg",
+            "name": "Vitamin B6",
+            "unit": "mg",
+            "category": "vitamins",
+            "food_total": 4.772719499999999,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 4.772719499999999
+          },
+          {
+            "id": "biotin_mcg",
+            "name": "Vitamin B7 biotin",
+            "unit": "µg",
+            "category": "vitamins",
+            "food_total": null,
+            "known_food_count": 0,
+            "food_count": 23,
+            "partial_food_count": 0,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": null
+          },
+          {
+            "id": "folate_mcg_dfe",
+            "name": "Vitamin B9 folate",
+            "unit": "µg DFE",
+            "category": "vitamins",
+            "food_total": 683.9985,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 683.9985
+          },
+          {
+            "id": "vitamin_b12_mcg",
+            "name": "Vitamin B12",
+            "unit": "µg",
+            "category": "vitamins",
+            "food_total": 8.2012,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 8.2012
+          },
+          {
+            "id": "calcium_mg",
+            "name": "Calcium",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 2357.2933628757355,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 16,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 2357.2933628757355
+          },
+          {
+            "id": "iron_mg",
+            "name": "Iron",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 22.32103963089286,
+            "known_food_count": 23,
+            "food_count": 23,
+            "partial_food_count": 16,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 22.32103963089286
+          },
+          {
+            "id": "magnesium_mg",
+            "name": "Magnesium",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 692.8285000000002,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 692.8285000000002
+          },
+          {
+            "id": "phosphorus_mg",
+            "name": "Phosphorus",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 3140.696,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 3140.696
+          },
+          {
+            "id": "potassium_mg",
+            "name": "Potassium",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 7683.981214285714,
+            "known_food_count": 22,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 7683.981214285714
+          },
+          {
+            "id": "sodium_mg",
+            "name": "Sodium",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 1378.1126172011557,
+            "known_food_count": 22,
+            "food_count": 23,
+            "partial_food_count": 14,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 1378.1126172011557
+          },
+          {
+            "id": "zinc_mg",
+            "name": "Zinc",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 24.443925,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 24.443925
+          },
+          {
+            "id": "copper_mg",
+            "name": "Copper",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 2.5871869999999997,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 2.5871869999999997
+          },
+          {
+            "id": "manganese_mg",
+            "name": "Manganese",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": 7.0361875,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 7.0361875
+          },
+          {
+            "id": "selenium_mcg",
+            "name": "Selenium",
+            "unit": "µg",
+            "category": "minerals",
+            "food_total": 212.98835,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 212.98835
+          },
+          {
+            "id": "iodine_mcg",
+            "name": "Iodine",
+            "unit": "µg",
+            "category": "minerals",
+            "food_total": null,
+            "known_food_count": 0,
+            "food_count": 23,
+            "partial_food_count": 0,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": null
+          },
+          {
+            "id": "chloride_mg",
+            "name": "Chloride",
+            "unit": "mg",
+            "category": "minerals",
+            "food_total": null,
+            "known_food_count": 0,
+            "food_count": 23,
+            "partial_food_count": 0,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": null
+          },
+          {
+            "id": "chromium_mcg",
+            "name": "Chromium",
+            "unit": "µg",
+            "category": "minerals",
+            "food_total": null,
+            "known_food_count": 0,
+            "food_count": 23,
+            "partial_food_count": 0,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": null
+          },
+          {
+            "id": "molybdenum_mcg",
+            "name": "Molybdenum",
+            "unit": "µg",
+            "category": "minerals",
+            "food_total": null,
+            "known_food_count": 0,
+            "food_count": 23,
+            "partial_food_count": 0,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": null
+          },
+          {
+            "id": "choline_mg",
+            "name": "Choline",
+            "unit": "mg",
+            "category": "other",
+            "food_total": 1245.47915,
+            "known_food_count": 20,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 1245.47915
+          },
+          {
+            "id": "cholesterol_mg",
+            "name": "Cholesterol",
+            "unit": "mg",
+            "category": "other",
+            "food_total": 1296.4729411764706,
+            "known_food_count": 22,
+            "food_count": 23,
+            "partial_food_count": 14,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 1296.4729411764706
+          },
+          {
+            "id": "ala_g",
+            "name": "Omega 3 ALA",
+            "unit": "g",
+            "category": "other",
+            "food_total": 1.7295914285714287,
+            "known_food_count": 8,
+            "food_count": 23,
+            "partial_food_count": 6,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 1.7295914285714287
+          },
+          {
+            "id": "epa_g",
+            "name": "Omega 3 EPA",
+            "unit": "g",
+            "category": "other",
+            "food_total": 0.029900000000000003,
+            "known_food_count": 19,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 0.029900000000000003
+          },
+          {
+            "id": "dha_g",
+            "name": "Omega 3 DHA",
+            "unit": "g",
+            "category": "other",
+            "food_total": 0.2646,
+            "known_food_count": 19,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 0.2646
+          },
+          {
+            "id": "omega3_total_g",
+            "name": "Omega 3 total reported",
+            "unit": "g",
+            "category": "other",
+            "food_total": null,
+            "known_food_count": 0,
+            "food_count": 23,
+            "partial_food_count": 0,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": null
+          },
+          {
+            "id": "caffeine_mg",
+            "name": "Caffeine in reported foods",
+            "unit": "mg",
+            "category": "other",
+            "food_total": 209.6,
+            "known_food_count": 19,
+            "food_count": 23,
+            "partial_food_count": 15,
+            "logged_supplement_total": 0,
+            "logged_supplement_unknown": false,
+            "recorded_total": 209.6
+          }
+        ],
+        "supplements": [
+          {
+            "name": "Vitamin D3",
+            "nutrient_id": "vitamin_d_mcg",
+            "amount": 25.0,
+            "unit": "µg"
+          }
+        ],
+        "scenario_note": "Selected portion/recipe scenarios span approximately 3,385–3,796 kcal. It is not a confidence interval and does not cover every uncertainty. The energy range models the edible half-chicken portion and tablespoon weight of maca. Product substitutions and unreported cooking oil or seasonings are outside the range.",
+        "source_note": "Reported counts and volumes, with saved portion estimates and USDA comparators for brewed coffee and black pepper. The yogurt tub size, sardine serving and edible chicken weight are estimates. L-theanine was reported at 200 mg.",
+        "version": 1,
+        "reviewed_date": "2026-12-09",
+        "revision_note": "Recorded December 8 food and supplements."
       }
     }
   ],
