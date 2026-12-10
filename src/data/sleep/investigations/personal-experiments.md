@@ -9,7 +9,7 @@ order: 4
 
 ## The current routine proposal
 
-**December 10 — compare high sleep grading with recovery and experience.** The Oura episode began about 32 minutes earlier than yesterday, with **95**, **9h09m30s** estimated asleep and timing **95**. Sleeping pulse rose and HRV remained low at **32 ms**. COROS returned **82 / 9h30m**, HRV **36 ms**. Morning experience, evening conditions and the separate rest detection have not been confirmed. [Diary](/sleep/record/#night-2026-12-10) · [Curves](/sleep/charts/#night-2026-12-10)
+**December 10 — compare high sleep grading with recovery and experience.** The Oura episode began about 32 minutes earlier than yesterday, with **95**, **9h09m30s** estimated asleep and timing **95**. Sleeping pulse rose and HRV remained low at **32 ms**. COROS returned **82 / 9h30m**, HRV **36 ms**. The user reports very intense dreams and no naps, disputing the separate rest detection. Morning alertness and evening conditions remain unreported. [Diary](/sleep/record/#night-2026-12-10) · [Curves](/sleep/charts/#night-2026-12-10)
 
 **December 9 — separate sleep grading from the cardiac trend.** Scores improved to **Oura 90 / COROS 83** while overnight HRV fell again to **33 / 34 ms**. Oura’s window began about 19 minutes earlier than yesterday, with timing **89**. The user confirms time spent awake in bed after waking; exact clock times, morning alertness and evening conditions remain unreported. [Diary](/sleep/record/#night-2026-12-09) · [Curves](/sleep/charts/#night-2026-12-09)
 

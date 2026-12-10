@@ -8294,7 +8294,7 @@
             "time_in_bed": 2520,
             "total_sleep_duration": 1590,
             "type": "rest",
-            "confirmation": "Unconfirmed. The user has not reported whether this detected interval was actual sleep."
+            "confirmation": "Disputed. The user reports no naps."
           }
         ],
         "source": "Authenticated Oura API V2 with December 10–11 date filters and pagination exhausted. Main long_sleep selected; separate rest detection retained."
@@ -8345,10 +8345,10 @@
         "restfulness": null,
         "morning_sleepiness": null,
         "daytime_sleepiness": null,
-        "dream_recall": null,
+        "dream_recall": "Very intense dreams during the night.",
         "caffeine_mg_and_time": null,
         "alcohol_and_time": null,
-        "naps": null,
+        "naps": "No naps reported.",
         "intended_bedtime": null,
         "environment": null,
         "stress": null,
@@ -8356,7 +8356,9 @@
         "hydration_and_bathroom": null,
         "illness": null
       },
-      "story": [],
+      "story": [
+        "The night involved very intense dreams. I did not nap."
+      ],
       "plans": [],
       "corrections": [],
       "context": [],
@@ -8366,7 +8368,7 @@
         "Oura timing rose from 89 to 95 and total sleep from 94 to 99. Deep, REM, efficiency, latency and restfulness contributors were 98, 95, 97, 97 and 81. Estimated sleep efficiency was 92%.",
         "Oura estimated 2h12m deep sleep, 1h58m REM and 4h59m30s light sleep. Its sleeping pulse rose from 58.25 to 61.375 bpm and the minimum from 52 to 54 bpm. HRV moved from 33 to 32 ms.",
         "COROS sleep HRV rose from 34 to 36 ms, still graded Below normal against its 38–58 ms range and 48 ms baseline. Oura Readiness fell from 80 to 75, with resting-heart-rate contributor 32 and HRV-balance contributor 50.",
-        "Oura also returned a separate rest detection on December 9, 18:48:07–19:30:07 PST, estimating 26m30s asleep. Actual dozing is unconfirmed. The user has not supplied morning experience or evening context."
+        "Oura returned a separate rest detection on December 9, 18:48:07–19:30:07 PST, estimating 26m30s asleep. The user reports no naps, disputing this detection, and describes very intense dreams during the night. Exact sleep attempt, final waking and morning alertness remain unreported."
       ],
       "next_focus": [],
       "next_focus_references": [],
