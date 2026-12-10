@@ -67,6 +67,7 @@ const frontmatter = {
     <p class="dim">{missingDays.length ? <>No food log for {missingDays.map(day => date(day.stamp)).join(", ")}. </> : <>Every date in this period has a food log. </>}A missing log means unknown intake. Earlier reports without an established eating date are kept <a href="#undated-reports">separately</a>.</p>
   </aside>}
   {latestEntry && <p class="latest-link"><strong>Latest:</strong> <a href={`#${latestEntry.id}`}>{date(latestEntry.food_date!)} — {shortTitle(latestEntry)}</a></p>}
+  <p class="history-note"><a href="/nutrition/energy/">Food and activity</a>{" — "}compare historical intake estimates with Oura Total Burn on the same dates.</p>
   <h2 id="record-index">Daily history</h2>
   <p class="dim history-note">Eating dates, newest first. Calories and protein use portion and recipe estimates; a subtotal omits foods without a usable estimate. These are intake records, not measurements of health or progress.</p>
   {history.map(group => <section aria-labelledby={`food-month-${group.key}`}>

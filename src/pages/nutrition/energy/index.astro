@@ -1,0 +1,248 @@
+---
+import Post from '../../../layouts/Post.astro';
+import NutritionNav from '../../../components/NutritionNav.astro';
+import { buildEnergyHistory } from '../../../lib/food-energy.mjs';
+import activity from '../../../data/nutrition/energy-activity.json';
+import foodRecord from '../../../data/nutrition/record.json';
+
+const { days, summary, through, activityThrough, reviewedOn } = buildEnergyHistory(foodRecord, activity);
+const frontmatter = {
+  title: 'Food and activity',
+  description: 'Historical food estimates beside Oura total energy expenditure, with matched dates, activity context and visible gaps.',
+  updated: reviewedOn,
+};
+const fmt = (value) => value == null ? 'Unavailable' : Math.round(value).toLocaleString('en-US');
+const date = (stamp) => new Date(`${stamp}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const shortDate = (stamp) => new Date(`${stamp}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const foodLabel = (day) => ({ estimated: 'Food estimate', partial: 'Partial food report', missing: 'No food log', unquantified: 'No usable food estimate', ambiguous: 'Food date or scope unresolved' }[day.foodStatus] ?? 'Food scope unresolved');
+const ouraLabel = (day) => ({ usable: 'Oura Total Burn estimate', incomplete: 'Oura coverage incomplete', missing: 'Oura unavailable' }[day.ouraStatus] ?? 'Oura scope unresolved');
+const plottedDays = days.filter(day => !summary.firstDate || day.date >= summary.firstDate);
+const graphDays = plottedDays.length ? plottedDays : days;
+const daysFor = (view) => view === 'daily' ? days : graphDays;
+const initialDay = days.at(-1);
+const rows = [...days].reverse();
+const DAY = 86400000;
+const W = 660, L = 66, R = 642, T = 22, B = 232;
+const time = (day) => Date.parse(`${day}T00:00:00Z`);
+const x = (day, view) => {
+  const plotted = daysFor(view);
+  const start = time(plotted[0]?.date ?? through), end = time(plotted.at(-1)?.date ?? through);
+  return L + (R-L) * (time(day)-start) / Math.max(DAY, end-start);
+};
+const maxValue = Math.max(4000, ...days.flatMap(day => [day.foodKcal, day.ouraStatus === 'usable' ? day.ouraTotalKcal : null, day.rolling?.foodKcal, day.rolling?.ouraTotalKcal]).filter(value => Number.isFinite(value)));
+const ceiling = Math.ceil(maxValue / 1000) * 1000;
+const y = (value) => B - (B-T) * value / ceiling;
+const valuesFor = (day, view, series) => view === 'rolling'
+  ? day.rolling?.[series === 'food' ? 'foodKcal' : 'ouraTotalKcal'] ?? null
+  : series === 'food' ? day.foodStatus === 'estimated' ? day.foodKcal : null : day.ouraStatus === 'usable' ? day.ouraTotalKcal : null;
+const pathsFor = (view, series) => {
+  const paths = [];
+  let segment = '';
+  for (const day of daysFor(view)) {
+    const value = valuesFor(day, view, series);
+    if (!Number.isFinite(value)) { if (segment) paths.push(segment); segment = ''; continue; }
+    segment += `${segment ? 'L' : 'M'}${x(day.date, view).toFixed(2)},${y(value).toFixed(2)} `;
+  }
+  if (segment) paths.push(segment);
+  return paths;
+};
+const ticksFor = (view) => daysFor(view).filter((_, i, plotted) => i === 0 || i === plotted.length - 1 || i % Math.max(1, Math.ceil(plotted.length / 4)) === 0);
+const hasRolling = graphDays.some(day => day.rolling);
+---
+<Post frontmatter={frontmatter}>
+  <NutritionNav current="energy" compact />
+  <p>Logged intake and Oura Total Burn across the same dates.</p>
+  <p class="page-links"><a href="/nutrition/record/">Food record</a>{' · '}<a href="#daily-detail">Inspect a date</a>{' · '}<a href="#methods">How to read this</a></p>
+
+  <section aria-labelledby="history-heading">
+    <h2 id="history-heading">Across days</h2>
+    <div class="view-control"><label for="energy-view">View</label><select id="energy-view" disabled><option value="rolling" selected>7-day paired average</option><option value="daily">Daily estimates</option></select></div>
+    <p class="legend"><span class="legend-food" aria-hidden="true"></span> Food estimate <span class="legend-oura" aria-hidden="true"></span> Oura Total Burn</p>
+    {['rolling', 'daily'].map(view => <figure id={`${view}-view`} hidden={view !== 'rolling'} class="history-figure">
+      <svg viewBox={`0 0 ${W} 275`} role="group" aria-label={view === 'rolling' ? 'Seven-calendar-day paired averages, kilocalories per day' : 'Daily food and Oura Total Burn estimates, kilocalories'}>
+        <title>{view === 'rolling' ? 'Seven-day paired averages' : 'Daily estimates'}</title>
+        <desc>{view === 'rolling' ? 'Both lines use the same dates in each seven-calendar-day window, with at least five paired days. Missing windows break the line.' : 'Food and Oura estimates retain their own coverage. Partial food reports appear as separate hollow diamonds and are excluded from comparisons. Incomplete Oura dates are gaps.'} Select a point with a click, Enter or Space to inspect the date below.</desc>
+        {[0, ceiling/2, ceiling].map(tick => <g><line x1={L} x2={R} y1={y(tick)} y2={y(tick)} class="grid" /><text x={L-9} y={y(tick)+4} text-anchor="end">{fmt(tick)}</text></g>)}
+        <text x={L} y="11" class="axis-label">kcal/day</text>
+        {['food', 'oura'].map(series => <>
+          {pathsFor(view, series).map(path => <path d={path} class={`series series-${series}`} />)}
+          {daysFor(view).map(day => {
+            const value = valuesFor(day, view, series);
+            return Number.isFinite(value) && <circle cx={x(day.date, view)} cy={y(value)} r="4" class={`point point-${series}`} tabindex="0" role="button" data-energy-date={day.date} data-energy-view={view} aria-label={`${date(day.date)}, ${series === 'food' ? 'Food estimate' : 'Oura Total Burn'} ${fmt(value)} kilocalories per day${view === 'rolling' ? `, ${day.rolling.pairedDays} paired days` : ''}. Inspect date.`}><title>{shortDate(day.date)} · {fmt(value)} kcal/day</title></circle>;
+          })}
+        </>)}
+        {view === 'daily' && days.filter(day => day.foodStatus === 'partial' && Number.isFinite(day.foodKcal)).map(day => <path d={`M${x(day.date, view)},${y(day.foodKcal)-5} l5,5 l-5,5 l-5,-5 Z`} class="partial-point" tabindex="0" role="button" data-energy-date={day.date} aria-label={`${date(day.date)}, partial food report ${fmt(day.foodKcal)} kilocalories, excluded from paired comparisons. Inspect date.`}><title>{shortDate(day.date)} · partial food report · {fmt(day.foodKcal)} kcal</title></path>)}
+        {ticksFor(view).map(day => <text x={x(day.date, view)} y="256" text-anchor={day === daysFor(view)[0] ? 'start' : day === daysFor(view).at(-1) ? 'end' : 'middle'}>{shortDate(day.date)}</text>)}
+      </svg>
+      <figcaption>{view === 'rolling' ? <>{shortDate(graphDays[0].date)}–{shortDate(graphDays.at(-1).date)} · Trailing seven calendar days, with at least five paired days in each window. Both lines use exactly those paired dates. A blank window stays blank.{!hasRolling && ' No window currently has enough paired dates.'}</> : <>{shortDate(days[0].date)}–{shortDate(days.at(-1).date)} · Each line retains its own daily coverage. Hollow diamonds show partial food reports, excluded from comparisons. Missing food logs and unreliable Oura days stay blank. Active calories are shown separately below.</>}</figcaption>
+    </figure>)}
+    <p class="chart-help">Select a point to inspect its date or open <a href="#dated-values">all dated values</a>.</p>
+    <noscript><p>The seven-day graph and full dated values remain available. Selecting a point or switching views requires JavaScript.</p></noscript>
+  </section>
+
+  <aside class="coverage" aria-label="Paired coverage">
+    <p><strong>{summary.pairedDays} paired days</strong>{summary.firstDate && summary.lastDate && <> · {shortDate(summary.firstDate)}–{shortDate(summary.lastDate)} {summary.lastDate.slice(0,4)}</>}</p>
+    <dl class="paired-summary">
+      <div><dt>Food estimate</dt><dd>{fmt(summary.foodKcal)} <span>kcal/day</span></dd></div>
+      <div><dt>Oura Total Burn</dt><dd>{fmt(summary.ouraTotalKcal)} <span>kcal/day</span></dd></div>
+    </dl>
+    {activityThrough && <p class="note">Wearable data through {date(activityThrough)}.</p>}
+  </aside>
+
+  <section id="daily-detail" aria-labelledby="daily-heading">
+    <h2 id="daily-heading">Inspect a date</h2>
+    <div class="date-control"><button id="previous-day" type="button" aria-label="Previous date">←</button><label for="energy-date">Date</label><select id="energy-date">{rows.map(day => <option value={day.date} selected={day.date === initialDay.date}>{date(day.date)}{day.paired ? '' : ' · unpaired'}</option>)}</select><button id="next-day" type="button" aria-label="Next date">→</button></div>
+    <div id="selected-day" class="day-detail" aria-live="polite" aria-atomic="true">
+      <h3>{date(initialDay.date)}</h3>
+      <p><strong>{foodLabel(initialDay)}:</strong> {fmt(initialDay.foodKcal)}{initialDay.foodKcal != null && ' kcal'}. {initialDay.foodReason}</p>
+      <p><strong>{ouraLabel(initialDay)}:</strong> {initialDay.ouraStatus === 'usable' ? `${fmt(initialDay.ouraTotalKcal)} kcal` : 'Not used in the comparison'}. {initialDay.ouraReason}</p>
+      <p>{initialDay.paired ? 'This date is included in paired comparisons.' : 'This date is excluded from paired comparisons.'}</p>
+      {initialDay.foodLinks.length > 0 && <ul>{initialDay.foodLinks.map(link => <li><a href={`/nutrition/record/#${link.id}`}>{link.title}</a></li>)}</ul>}
+    </div>
+  </section>
+
+  <details id="dated-values" class="dated-values">
+    <summary>All dated values and coverage</summary>
+    <p class="note">One row per calendar date, newest first. Values are rounded to whole kcal. A dash marks missing data. Partial food reports describe the foods logged.</p>
+    <div class="tablewrap"><table aria-label="Food and activity daily estimates and coverage"><thead><tr><th scope="col">Date</th><th scope="col">Food<br />kcal</th><th scope="col">Oura total<br />kcal</th><th scope="col">Coverage and context</th></tr></thead><tbody>{rows.map(day => <tr id={`day-${day.date}`}>
+      <th scope="row"><a href={`#day-${day.date}`} data-energy-date={day.date}>{shortDate(day.date)} {day.date.slice(0,4)}</a></th>
+      <td>{day.foodKcal == null ? '—' : fmt(day.foodKcal)}{day.foodStatus !== 'estimated' && day.foodKcal != null && <span class="cell-note">Partial / excluded</span>}</td>
+      <td>{day.ouraTotalKcal == null ? '—' : fmt(day.ouraTotalKcal)}{day.ouraStatus !== 'usable' && day.ouraTotalKcal != null && <span class="cell-note">Excluded</span>}</td>
+      <td>{day.paired ? 'Paired' : `${foodLabel(day)} · ${ouraLabel(day)}`}{day.ouraStatus !== 'usable' && day.ouraReason && <span class="cell-note">{day.ouraReason}</span>}{day.holiday && <span class="cell-note">Food tracking gap</span>}{day.corosRunCount > 0 && <span class="cell-note">COROS: {day.corosRunCount} run{day.corosRunCount === 1 ? '' : 's'}{day.corosRunKm != null && ` · ${Number(day.corosRunKm.toFixed(1))} km`}, {Math.round(day.corosRunMinutes)} min</span>}</td>
+    </tr>)}</tbody></table></div>
+  </details>
+
+  <details class="running-context">
+    <summary>Recorded running context</summary>
+    <div class="tablewrap"><table aria-label="Paired-day estimates grouped by COROS recorded running"><thead><tr><th scope="col">COROS running record</th><th scope="col">Paired dates</th><th scope="col">Food<br />kcal/day</th><th scope="col">Oura total<br />kcal/day</th></tr></thead><tbody>
+      <tr><th scope="row">At least one recorded run</th><td>{summary.run.days}</td><td>{fmt(summary.run.foodKcal)}</td><td>{fmt(summary.run.ouraTotalKcal)}</td></tr>
+      <tr><th scope="row">No recorded run</th><td>{summary.noRun.days}</td><td>{fmt(summary.noRun.foodKcal)}</td><td>{fmt(summary.noRun.ouraTotalKcal)}</td></tr>
+    </tbody></table></div>
+    <p class="note">Only paired dates with known COROS running coverage enter these groups. A day without a recorded run can still include walking, cycling or other activity. These descriptive groups do not isolate the effect of running.</p>
+  </details>
+
+  <details id="methods" class="methods">
+    <summary>Sources and how to read this comparison</summary>
+    <p>Intake uses accepted calculations attached to the <a href="/nutrition/record/">reported eating dates</a>. Quantities, recipes and generic food composition remain estimates. An undated report, a usual pattern or an explicitly partial report does not fill a calendar day. The holiday gap stays unknown.</p>
+    <p>Oura Total Burn is the device’s estimate of total daily expenditure. Oura active calories and COROS active calories have narrower, different scopes. They are shown as context, kept separate and never added to Oura Total Burn. Running distance and duration cover the workouts logged in COROS.</p>
+    <p>The default trend uses trailing seven-calendar-day windows. Each point requires at least five dates with both a usable food estimate and usable Oura coverage, and both means use those same dates. The daily view preserves each source’s gaps. Means describe the available paired days, which may not represent the unlogged period.</p>
+    <p>Dates follow the source labels. Oura assigns activity to a 4 a.m.–4 a.m. day. Food reports use the eating calendar date. The date inspector explains wearable exclusions and gaps. Food portions and wearable burn estimates both carry error, so their difference gives only a rough comparison.</p>
+    <p><a href="https://partnersupport.ouraring.com/hc/en-us/articles/29160913203219-Understanding-the-Different-Types-of-Oura-Days-in-Oura-API-Data">Oura daily boundaries</a>{' · '}<a href="https://support.ouraring.com/hc/en-us/articles/360025576833-How-Oura-Measures-Steps-Activity">Oura activity definitions</a>{' · '}<a href="https://support.coros.com/hc/en-us/articles/4406604054932-Measuring-Active-Calories-on-COROS-Watches">COROS active calories</a></p>
+    <p><a href="/nutrition/research/calibrating-energy-and-body-composition/">Calibrating energy and body composition</a>{' · '}<a href="/running/record/">Running record</a></p>
+  </details>
+  <script id="food-energy-data" type="application/json" set:html={JSON.stringify({ days }).replace(/</g, '\\u003c')} />
+</Post>
+
+<script>
+  const payload = JSON.parse(document.getElementById('food-energy-data')!.textContent!);
+  const days = payload.days;
+  const select = document.getElementById('energy-date') as HTMLSelectElement;
+  const view = document.getElementById('energy-view') as HTMLSelectElement;
+  const detail = document.getElementById('selected-day')!;
+  const previous = document.getElementById('previous-day') as HTMLButtonElement;
+  const next = document.getElementById('next-day') as HTMLButtonElement;
+  const format = (value: number | null) => value == null ? 'Unavailable' : Math.round(value).toLocaleString('en-US');
+  const label = (stamp: string) => new Date(`${stamp}T12:00:00Z`).toLocaleDateString('en-GB', {day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+  function paragraph(title: string, text: string) {
+    const p = document.createElement('p');
+    const strong = document.createElement('strong'); strong.textContent = `${title}: `;
+    p.append(strong, document.createTextNode(text)); return p;
+  }
+  function showDay(stamp: string, writeHash = true) {
+    const index = days.findIndex(day => day.date === stamp);
+    if (index < 0) return;
+    const day = days[index]; select.value = day.date;
+    previous.disabled = index === 0; next.disabled = index === days.length - 1;
+    const title = document.createElement('h3'); title.textContent = label(day.date);
+    const foodScope = ({estimated:'Food estimate',partial:'Partial food report',missing:'No food log',unquantified:'No usable food estimate',ambiguous:'Food date or scope unresolved'})[day.foodStatus] ?? 'Food scope unresolved';
+    detail.replaceChildren(title, paragraph(foodScope, `${day.foodKcal == null ? 'Unavailable' : `${format(day.foodKcal)} kcal`}.${day.foodReason ? ` ${day.foodReason}` : ''}`), paragraph('Oura Total Burn', `${day.ouraStatus === 'usable' ? `${format(day.ouraTotalKcal)} kcal` : day.ouraTotalKcal != null ? `${format(day.ouraTotalKcal)} kcal reported, excluded from comparison` : 'Unavailable for comparison'}.${day.ouraReason ? ` ${day.ouraReason}` : ''}`));
+    const pairing = document.createElement('p'); pairing.className = 'pairing-note'; pairing.textContent = day.paired ? 'Included in paired comparisons.' : 'Excluded from paired comparisons.'; detail.append(pairing);
+    if (day.holiday) { const p = document.createElement('p'); p.textContent = 'Holiday / food tracking gap: intake remains unknown.'; detail.append(p); }
+    const context = document.createElement('dl'); context.className = 'activity-context';
+    for (const [name, value] of [['Oura active calories', day.ouraActiveKcal == null ? 'Unavailable' : `${format(day.ouraActiveKcal)} kcal`], ['COROS active calories', day.corosActiveKcal == null ? 'Unavailable' : `${format(day.corosActiveKcal)} kcal`], ['COROS recorded runs', day.corosRunCount == null ? 'Unavailable' : `${day.corosRunCount} run${day.corosRunCount === 1 ? '' : 's'}${day.corosRunKm != null ? ` · ${Number(day.corosRunKm.toFixed(1))} km` : ''}${day.corosRunMinutes != null ? ` · ${Math.round(day.corosRunMinutes)} min` : ''}`]]) {
+      const wrap = document.createElement('div'); const dt = document.createElement('dt'); dt.textContent = name; const dd = document.createElement('dd'); dd.textContent = value; wrap.append(dt,dd); context.append(wrap);
+    }
+    detail.append(context);
+    if (day.rolling) detail.append(paragraph('Seven-day paired average ending here', `${format(day.rolling.foodKcal)} kcal food · ${format(day.rolling.ouraTotalKcal)} kcal Oura Total Burn · ${day.rolling.pairedDays} paired days.`));
+    else detail.append(paragraph('Seven-day paired average ending here', 'Unavailable: fewer than five paired dates in this window, or this endpoint is excluded.'));
+    if (day.foodLinks.length) { const list = document.createElement('ul'); for (const source of day.foodLinks) { const li = document.createElement('li'); const link = document.createElement('a'); link.href = `/nutrition/record/#${encodeURIComponent(source.id)}`; link.textContent = source.title; li.append(link); list.append(li); } detail.append(list); }
+    if (writeHash) history.replaceState(null, '', `#day-${day.date}`);
+    for (const dot of document.querySelectorAll('[data-energy-date]')) { if (dot.getAttribute('data-energy-date') === day.date) dot.setAttribute('aria-current', 'date'); else dot.removeAttribute('aria-current'); }
+  }
+  view.disabled = false;
+  view.addEventListener('change', () => { for (const mode of ['rolling','daily']) document.getElementById(`${mode}-view`)!.hidden = view.value !== mode; });
+  select.addEventListener('change', () => showDay(select.value));
+  previous.addEventListener('click', () => { const index = days.findIndex(day => day.date === select.value); if(index > 0) showDay(days[index-1].date); });
+  next.addEventListener('click', () => { const index = days.findIndex(day => day.date === select.value); if(index < days.length-1) showDay(days[index+1].date); });
+  function selectTarget(event: Event) { const target = (event.target as Element)?.closest?.('[data-energy-date]'); if (!target) return; if(event instanceof KeyboardEvent && event.key !== 'Enter' && event.key !== ' ') return; event.preventDefault(); showDay(target.getAttribute('data-energy-date')!); document.getElementById('daily-detail')!.scrollIntoView({block:'nearest'}); }
+  document.addEventListener('click', selectTarget);
+  document.addEventListener('keydown', event => { if((event.target as Element)?.matches?.('circle[data-energy-date], path[data-energy-date]')) selectTarget(event); });
+  function fromHash() {
+    const stamp = location.hash.match(/^#day-(\d{4}-\d{2}-\d{2})$/)?.[1];
+    if(stamp) { showDay(stamp,false); document.getElementById('daily-detail')!.scrollIntoView({block:'start'}); return; }
+    const target = document.getElementById(location.hash.slice(1));
+    if(target instanceof HTMLDetailsElement) { target.open = true; target.scrollIntoView({block:'start'}); }
+  }
+  window.addEventListener('hashchange',fromHash);
+  showDay(select.value,false); fromHash();
+</script>
+
+<style>
+  .page-links, .chart-help, .note { font-size: 12px; }
+  .coverage { margin: 28px 0; padding: 16px 0 16px 18px; border-left: 1px solid var(--rule); }
+  .coverage p { margin-bottom: 12px; }
+  .coverage p:last-child { margin-bottom: 0; }
+  .paired-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 14px 0; }
+  .paired-summary dt, .paired-summary dd span { font-size: 12px; }
+  .paired-summary dd { font-size: 20px; margin: 2px 0 0; }
+  .paired-summary dd span { color: var(--dim); }
+  .note, .chart-help { color: var(--dim); }
+  .view-control, .date-control { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  select, button { font: inherit; font-size: 12px; color: var(--fg); background: var(--bg); border: 1px solid var(--control-border); padding: 8px; min-height: 40px; max-width: 100%; }
+  button { min-width: 40px; cursor: pointer; }
+  button:disabled { color: var(--dim); cursor: default; opacity: .5; }
+  select:focus-visible, button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 11px; margin: 18px 0 8px; }
+  .legend-food, .legend-oura { width: 24px; border-top: 2px solid var(--fg); display: inline-block; }
+  .legend-oura { border-top-style: dashed; margin-left: 14px; }
+  .history-figure { margin: 10px 0 18px; }
+  .history-figure[hidden] { display: none; }
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  svg text { fill: var(--dim); font: 11px ui-monospace, monospace; }
+  .grid { stroke: var(--rule); stroke-width: 1; }
+  .series { fill: none; stroke: var(--fg); stroke-width: 2; }
+  .series-oura { stroke-dasharray: 7 5; }
+  .point { stroke: var(--fg); stroke-width: 1.2; cursor: pointer; }
+  .point-food { fill: var(--fg); }
+  .point-oura { fill: var(--bg); }
+  .partial-point { fill: var(--bg); stroke: var(--dim); stroke-width: 1.5; cursor: pointer; }
+  .partial-point:hover, .partial-point:focus-visible { stroke-width: 3; outline: none; }
+  .point:hover, .point:focus-visible, .point[aria-current] { stroke-width: 3; r: 5px; outline: none; }
+  figcaption { font-size: 12px; }
+  #daily-detail { scroll-margin-top: 24px; }
+  .day-detail { margin-top: 22px; padding-left: 18px; border-left: 1px solid var(--rule); }
+  .day-detail :global(h3) { margin-top: 0; }
+  .day-detail :global(p) { margin-bottom: 12px; }
+  .day-detail :global(.pairing-note), .day-detail :global(li) { font-size: 12px; }
+  .day-detail :global(.activity-context) { margin: 20px 0; font-size: 12px; }
+  .day-detail :global(.activity-context div) { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 6px 0; }
+  .day-detail :global(.activity-context dd) { margin: 0; }
+  details { margin: 32px 0; }
+  summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  details[open] > summary { margin-bottom: 20px; }
+  summary:focus-visible { outline: 1px solid var(--fg); outline-offset: 3px; }
+  .dated-values { scroll-margin-top: 24px; }
+  .dated-values table { font-size: 12px; }
+  .cell-note { display: block; font-size: 11px; color: var(--dim); margin-top: 4px; }
+  .methods { border-top: 1px solid var(--rule); padding-top: 18px; font-size: 12px; }
+  @media (max-width: 480px) {
+    svg text { font-size: 19px; }
+    .paired-summary { gap: 12px; }
+    .paired-summary dd { font-size: 18px; }
+    .date-control { gap: 8px; }
+    .date-control select { flex: 1; min-width: 120px; }
+    .date-control label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .day-detail { padding-left: 12px; }
+    .dated-values table { font-size: 11px; }
+  }
+</style>
