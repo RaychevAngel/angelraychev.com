@@ -8445,7 +8445,7 @@
             "time_in_bed": 1350,
             "total_sleep_duration": 690,
             "type": "sleep",
-            "confirmation": "Unconfirmed. No report about actual sleep during this detection has been supplied for this date."
+            "confirmation": "Disputed. The user reports no dozing or naps."
           }
         ],
         "source": "Authenticated Oura API V2 with December 11–12 date filters and pagination exhausted. Main long_sleep selected; separate sleep detection retained."
@@ -8497,21 +8497,27 @@
         "morning_sleepiness": null,
         "daytime_sleepiness": null,
         "dream_recall": null,
-        "caffeine_mg_and_time": null,
+        "caffeine_mg_and_time": "Coffee unchanged from the prior routine; exact amount and clock time not supplied.",
         "alcohol_and_time": null,
-        "naps": null,
-        "intended_bedtime": null,
+        "naps": "No dozing or naps reported.",
+        "intended_bedtime": "Went to bed late; exact attempt time not supplied.",
         "environment": null,
         "stress": null,
         "breathing_exercise": null,
         "hydration_and_bathroom": null,
         "illness": null
       },
-      "story": [],
+      "story": [
+        "I took a rest day, kept food and coffee the same, and went to bed late. I was awake in bed between about 11:33 and 12:19. I did not doze yesterday."
+      ],
       "plans": [],
-      "corrections": [],
+      "corrections": [
+        "Oura’s separate December 10 17:42:30–18:05 sleep detection is disputed: the user reports no dozing.",
+        "The user was awake in bed approximately 11:33–12:19. Oura’s native episode, sleep estimates and daily score remain unchanged."
+      ],
       "context": [
-        "On December 10 the user proposed finishing food earlier and taking a rest day because of soreness. Whether those changes happened, their exact timing and the caffeine intake have not yet been confirmed."
+        "The user confirms a rest day, unchanged food and coffee, and a later bedtime. Exact meal and caffeine times and amounts remain unspecified.",
+        "The user confirms being awake in bed during approximately 11:33–12:19, matching the interval between the two device endpoints more closely to reported wakefulness. Night quality and morning alertness were not rated."
       ],
       "interpretation": [
         "Oura Sleep Score fell from 95 to 83, while Readiness rose from 75 to 83. Its main episode was 02:48–12:19 PST, starting 2h11m53s later than December 10, with 8h03m estimated asleep and 1h28m awake.",
@@ -8519,7 +8525,7 @@
         "Oura estimated 2h10m deep sleep, 1h59m REM and 3h54m light sleep. Timing fell from 95 to 50, total-sleep contributor from 99 to 85 and efficiency contributor from 97 to 83. Estimated efficiency was 85%; latency was 9m30s.",
         "Oura average sleeping heart rate fell from 61.375 to 54.25 bpm, minimum from 54 to 49 bpm, and HRV rose from 32 to 47 ms. COROS official HRV rose from 36 to 53 ms, now Normal against a 37–57 ms range and 47 ms baseline.",
         "Oura temperature deviation was +0.23°C, breathing rate 12.25/min and estimated average oxygen saturation 94.545%, with breathing disturbance index 0. These are wearable estimates, not a clinical oxygen assessment.",
-        "Oura also detected 11m30s asleep within December 10 17:42:30–18:05 PST. This detection is unconfirmed; no prior no-nap report is assigned to this date. Actual sleep attempt, final waking, morning experience, food timing, rest-day completion and caffeine exposure remain unreported. The cardiac rebound does not establish an individual cause."
+        "The user confirms a rest day, unchanged food and coffee, late bedtime, no dozing and being awake in bed approximately 11:33–12:19. That awake interval fits COROS’s earlier ending more closely. The Oura evening detection is disputed; both providers’ native measurements remain unchanged. The cardiac rebound after a rest day supports training/recovery as a candidate contributor, but one comparison does not isolate causality or establish that caffeine has no effect. Exact meal/caffeine timing, sleep attempt and morning experience remain unspecified."
       ],
       "next_focus": [],
       "next_focus_references": [],
