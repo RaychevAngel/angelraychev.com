@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-12-10",
+  "reviewedOn": "2026-12-11",
   "partialFoodDates": ["2026-11-14"],
   "foodGaps": [{"startDate":"2026-11-17","endDate":"2026-12-04","kind":"holiday"}],
   "days": [
@@ -62,6 +62,7 @@
     {"date":"2026-12-06","oura":{"totalKcal":2804,"activeKcal":552,"coverage":"usable"},"coros":{"activeKcal":427,"runCount":1,"runMinutes":4.9,"runKm":1.04}},
     {"date":"2026-12-07","oura":{"totalKcal":2432,"activeKcal":211,"coverage":"usable"},"coros":{"activeKcal":232,"runCount":0,"runMinutes":0,"runKm":0}},
     {"date":"2026-12-08","oura":{"totalKcal":3002,"activeKcal":755,"coverage":"usable"},"coros":{"activeKcal":763,"runCount":1,"runMinutes":11.5,"runKm":2.49}},
-    {"date":"2026-12-09","oura":{"totalKcal":3129,"activeKcal":906,"coverage":"usable"},"coros":{"activeKcal":814,"runCount":3,"runMinutes":32.2,"runKm":6.89}}
+    {"date":"2026-12-09","oura":{"totalKcal":3129,"activeKcal":906,"coverage":"usable"},"coros":{"activeKcal":814,"runCount":3,"runMinutes":32.2,"runKm":6.89}},
+    {"date":"2026-12-10","oura":{"totalKcal":1942,"activeKcal":33,"coverage":"low_capture"},"coros":{"activeKcal":256,"runCount":0,"runMinutes":0,"runKm":0}}
   ]
 }
