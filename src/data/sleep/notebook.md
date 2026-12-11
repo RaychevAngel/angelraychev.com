@@ -1,6 +1,6 @@
 ---
 title: "Sleep performance"
-updated: "2026-12-10"
+updated: "2026-12-11"
 ---
 
 ## The target has to survive scrutiny
@@ -16,6 +16,8 @@ A fixed wake time is not the initial goal. Clock timing, regularity and alignmen
 <span id="what-the-first-two-observations-show"></span>
 
 ## What the observations show
+
+**December 11 — cardiac measures rebound, while sleep starts later.** Oura returned **83 / 8h03m estimated asleep**, with Readiness **75 → 83**. Its main window was **02:48–12:19 PST**, with **1h28m estimated awake** and timing **50**. COROS returned **86 / 8h41m asleep**, with **6 minutes awake**. Oura sleeping pulse fell **61.375 → 54.25 bpm** and HRV rose **32 → 47 ms**; COROS HRV rose **36 → 53 ms**, now Normal. Earlier food and a rest day were proposed yesterday, but their completion, caffeine exposure and the experienced outcome remain unconfirmed. [Diary](/sleep/record/#night-2026-12-11) · [Curves](/sleep/charts/#night-2026-12-11)
 
 **December 10 — Oura reaches 95 while cardiac recovery grades stay lower.** Oura estimated **9h09m30s asleep** in **00:36–10:37 PST**, with timing **95**. COROS returned **82 / 9h30m**. Oura’s sleeping pulse rose to **61.375 bpm**, HRV was **32 ms**, and Readiness fell to **75**. COROS HRV was **36 ms**, graded Below normal. The user reports very intense dreams and no naps, disputing the separate prior-evening rest detection. [Diary](/sleep/record/#night-2026-12-10) · [Curves](/sleep/charts/#night-2026-12-10)
 

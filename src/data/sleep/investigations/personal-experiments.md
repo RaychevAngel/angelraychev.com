@@ -1,13 +1,15 @@
 ---
 title: "Learning from personal experiments"
 description: "How a sleep improvement becomes a repeatable result: baselines, targets, controlled comparisons, functional outcomes and honest uncertainty."
-updated: "2026-12-10"
+updated: "2026-12-11"
 order: 4
 ---
 
 **A convincing result is a useful effect that survives repetition under described conditions.** This page connects the [targets](/sleep/targets/) and [strategy queue](/sleep/research/improvement-strategies/) to a decision: what to change, how to test it and whether to keep it. The first entry is a baseline observation; no personal intervention has yet been validated.
 
 ## The current routine proposal
+
+**December 11 — establish what happened before attributing the rebound.** Oura HRV rose **32 → 47 ms**, COROS **36 → 53 ms**, and Oura sleeping pulse fell **61.375 → 54.25 bpm**. Readiness rose to **83**, while Oura Sleep Score fell to **83** with a later **02:48–12:19 PST** main window. The user proposed earlier food and a rest day because of soreness; these are intended changes, with actual completion and caffeine intake still unconfirmed. The next comparison needs meal timing, training, actual sleep/waking and the morning experience. A single rebound cannot isolate a cause. [Diary](/sleep/record/#night-2026-12-11) · [Curves](/sleep/charts/#night-2026-12-11)
 
 **December 10 — compare high sleep grading with recovery and experience.** The Oura episode began about 32 minutes earlier than yesterday, with **95**, **9h09m30s** estimated asleep and timing **95**. Sleeping pulse rose and HRV remained low at **32 ms**. COROS returned **82 / 9h30m**, HRV **36 ms**. The user reports very intense dreams and no naps, disputing the separate rest detection. Morning alertness and evening conditions remain unreported. [Diary](/sleep/record/#night-2026-12-10) · [Curves](/sleep/charts/#night-2026-12-10)
 
