@@ -8636,23 +8636,27 @@
         "caffeine_mg_and_time": null,
         "alcohol_and_time": null,
         "naps": null,
-        "intended_bedtime": null,
+        "intended_bedtime": "Went to bed around 02:00; approximate reported time.",
         "environment": null,
         "stress": null,
         "breathing_exercise": null,
         "hydration_and_bathroom": null,
         "illness": null
       },
-      "story": [],
+      "story": [
+        "I went to bed around 02:00 and woke around 10:00. There were no late meals."
+      ],
       "plans": [],
       "corrections": [],
-      "context": [],
+      "context": [
+        "The user reports waking around 10:00. Whether waking was spontaneous or externally triggered, night quality, morning alertness and exact meal/caffeine timing remain unspecified."
+      ],
       "interpretation": [
         "Oura returned 82, down from 83, with 7h16m30s estimated asleep and 18m30s awake in a 02:27:01–10:02:01 PST episode. COROS returned 74, with 7h25m main sleep and 6 minutes awake; native clock labels are 02:29–10:00 with UTC offset unverified.",
         "Oura estimated 1h52m deep sleep, 1h42m REM and 3h42m30s light sleep. Timing rose from 50 to 75, total-sleep contributor fell from 85 to 74, and efficiency contributor reached 100. Estimated efficiency was 96%, with awake time still present; latency was 5m30s.",
         "Oura average sleeping pulse rose from 54.25 to 56.875 bpm and HRV fell from 47 to 35 ms. COROS HRV fell from 53 to 39 ms, graded Normal against its 38–58 ms range and 48 ms baseline.",
         "Oura Readiness fell from 83 to 75. The returned API contributor grades include HRV balance 34, resting heart rate 65 and recovery index 76. Temperature deviation was +0.12°C.",
-        "No additional Oura sleep detections or COROS naps were returned. Sleep quality, morning alertness, actual sleep attempt and final waking, training, meals and caffeine exposure remain unreported. December 10’s rest day is not assumed repeated."
+        "The user reports bed around 02:00, waking around 10:00 and no late meals. These approximate clock times broadly fit the recorded episode. Night quality, morning function, training and caffeine exposure remain unreported. No extra sleep detections or naps were returned; absence of a detection is not a self-report."
       ],
       "next_focus": [],
       "next_focus_references": [],
@@ -8761,26 +8765,32 @@
         "daytime_sleepiness": null,
         "dream_recall": null,
         "caffeine_mg_and_time": null,
-        "alcohol_and_time": null,
+        "alcohol_and_time": "One glass of alcohol on December 12; timing unspecified. The matching food record logs an 8 fl oz cocktail with an unspecified recipe.",
         "naps": null,
-        "intended_bedtime": null,
+        "intended_bedtime": "Went to bed around 02:00; approximate reported time.",
         "environment": null,
         "stress": null,
         "breathing_exercise": null,
         "hydration_and_bathroom": null,
         "illness": null
       },
-      "story": [],
+      "story": [
+        "I went to bed around 02:00 and woke around 09:00. There were no late meals.",
+        "I had one glass of alcohol yesterday."
+      ],
       "plans": [],
       "corrections": [],
-      "context": [],
+      "context": [
+        "The user reports waking around 09:00. Whether waking was spontaneous or externally triggered, night quality, morning alertness and exact meal/caffeine timing remain unspecified.",
+        "The user also reports a different sleep surface during this recent period. The exact wake-date attribution is not explicit; it is not assigned as a cause or a date-specific exposure."
+      ],
       "interpretation": [
         "Oura returned 78, down from 82, with 6h47m30s estimated asleep and 36m30s awake in a 01:43:01–09:07:01 PST episode. COROS returned 68, with 7h01m main sleep and 14 minutes awake; native clock labels are 01:52–09:07 with UTC offset unverified.",
         "The Oura episode began 44 minutes earlier than December 12, but ended 55 minutes earlier. Estimated sleep fell by 29 minutes. Timing rose from 75 to 96 while total-sleep contributor fell from 74 to 68; earlier clock timing did not preserve sleep duration.",
         "Oura estimated 1h29m deep sleep, 1h04m30s REM and 4h14m light sleep. REM fell by 37m30s, with its contributor falling 82 → 52. Deep-sleep and restfulness contributors fell 96 → 85 and 91 → 78. Estimated efficiency was 92%, with a 97-point efficiency contributor; latency was 17 minutes.",
         "Oura average sleeping pulse rose from 56.875 to 63.375 bpm, minimum from 50 to 55 bpm, and HRV fell 35 → 26 ms. COROS official HRV fell 39 → 32 ms, now Below normal against its 37–57 ms range and 47 ms baseline.",
         "Oura Readiness fell 75 → 60. Returned API contributor grades were resting heart rate 28, HRV balance 31 and recovery index 27. Temperature deviation was −0.01°C. These measurements identify a change, not its cause; current app and API contributor definitions may differ.",
-        "No additional Oura sleep detections or COROS naps were returned. Actual sleep attempt, final waking, night quality, morning function and evening conditions remain unreported. Prior food, caffeine and training routines are not assigned to this night without confirmation."
+        "The user reports bed around 02:00, waking around 09:00 and no late meals. These approximate clock times broadly fit the recorded episode. Night quality, morning function, training and caffeine exposure remain unreported. No extra sleep detections or naps were returned; absence of a detection is not a self-report. The December 12 food record logs one 8 fl oz cocktail, matching the reported alcohol before this sleep; alcohol content and drinking time are uncertain. Shorter sleep and alcohol are relevant exposures, but their individual effects on the lower HRV and higher sleeping pulse are not isolated."
       ],
       "next_focus": [],
       "next_focus_references": [],
