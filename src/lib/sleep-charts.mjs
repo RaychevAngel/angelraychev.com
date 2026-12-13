@@ -35,9 +35,16 @@ export function linePaths(points,x,y) {
 }
 const axis=(start,end,y) => {
   const ticks=[start]; const hour=3600000;
-  for(let t=Math.ceil(start/hour)*hour;t<end;t+=hour*2) if(t-start>Math.max(hour,(end-start)*.14)&&end-t>Math.max(hour,(end-start)*.14))ticks.push(t);
-  ticks.push(end);
   const label=crossesClockChange(start,end)?clockWithZone:clock;
+  // Reserve room for the larger mobile labels, including both endpoint labels.
+  const halfWidth=t=>label(t).length*14/2;
+  let previousRight=LEFT+2*halfWidth(start);
+  const endLeft=RIGHT-2*halfWidth(end);
+  for(let t=Math.ceil(start/hour)*hour;t<end;t+=hour*2) {
+    const x=X(t,start,end),half=halfWidth(t);
+    if(x-half>previousRight+10 && x+half<endLeft-10){ticks.push(t);previousRight=x+half;}
+  }
+  ticks.push(end);
   return ticks.map(t=>`<text x="${X(t,start,end)}" y="${y}" text-anchor="${t===start?'start':t===end?'end':'middle'}">${label(t)}</text>`).join('');
 };
 const svg=(label,desc,height,inner) => `<svg viewBox="0 0 660 ${height}" role="img" aria-label="${esc(label)}"><title>${esc(label)}</title><desc>${esc(desc)}</desc>${inner}</svg>`;

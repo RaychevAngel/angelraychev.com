@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "entries": [
     {
       "id": "2026-10-13",
@@ -8526,6 +8526,261 @@
         "Oura average sleeping heart rate fell from 61.375 to 54.25 bpm, minimum from 54 to 49 bpm, and HRV rose from 32 to 47 ms. COROS official HRV rose from 36 to 53 ms, now Normal against a 37–57 ms range and 47 ms baseline.",
         "Oura temperature deviation was +0.23°C, breathing rate 12.25/min and estimated average oxygen saturation 94.545%, with breathing disturbance index 0. These are wearable estimates, not a clinical oxygen assessment.",
         "The user confirms a rest day, unchanged food and coffee, late bedtime, no dozing and being awake in bed approximately 11:33–12:19. That awake interval fits COROS’s earlier ending more closely. The Oura evening detection is disputed; both providers’ native measurements remain unchanged. The cardiac rebound after a rest day supports training/recovery as a candidate contributor, but one comparison does not isolate causality or establish that caffeine has no effect. Exact meal/caffeine timing, sleep attempt and morning experience remain unspecified."
+      ],
+      "next_focus": [],
+      "next_focus_references": [],
+      "provider_availability": {
+        "oura": "available",
+        "coros": "available"
+      }
+    },
+    {
+      "id": "2026-12-12",
+      "wake_date": "2026-12-12",
+      "timezone": "America/Los_Angeles",
+      "date_basis": "Provider wake-up date. Oura episode timestamps use PST.",
+      "status": "Oura 82 / COROS 74. Shorter sleep and lower HRV than December 11.",
+      "retrieved_at": "2026-12-13T17:44:14.232303+00:00",
+      "provider_retrieved_at": {
+        "oura": "2026-12-13T17:44:14.232303+00:00",
+        "coros": "2026-12-13T17:44:14.313Z"
+      },
+      "oura": {
+        "model": "Oura Ring 5",
+        "hardware_type": "or5",
+        "firmware_version": "2.2.2",
+        "algorithm_version": "v2",
+        "score_eligible": true,
+        "sleep": {
+          "average_breath": 12.75,
+          "average_heart_rate": 56.875,
+          "average_hrv": 35,
+          "awake_time": 1110,
+          "bedtime_end": "2026-12-12T10:02:01.000-08:00",
+          "bedtime_start": "2026-12-12T02:27:01.000-08:00",
+          "day": "2026-12-12",
+          "deep_sleep_duration": 6720,
+          "efficiency": 96,
+          "latency": 330,
+          "light_sleep_duration": 13350,
+          "lowest_heart_rate": 50,
+          "rem_sleep_duration": 6120,
+          "time_in_bed": 27300,
+          "total_sleep_duration": 26190,
+          "type": "long_sleep"
+        },
+        "score": 82,
+        "contributors": {
+          "deep_sleep": 96,
+          "efficiency": 100,
+          "latency": 72,
+          "rem_sleep": 82,
+          "restfulness": 91,
+          "timing": 75,
+          "total_sleep": 74
+        },
+        "readiness_score": 75,
+        "temperature_deviation_c": 0.12,
+        "spo2_average_percent": 94.597,
+        "breathing_disturbance_index": 0,
+        "additional_sleep_episodes": [],
+        "source": "Authenticated Oura API V2 with December 12–14 date filters and pagination exhausted. Main long_sleep selected for 2026-12-12; no additional detections returned."
+      },
+      "coros": {
+        "model": "COROS PACE 4",
+        "firmware_version": null,
+        "algorithm_version": null,
+        "sleep_score": 74,
+        "daily_sleep_minutes": 445,
+        "main_sleep_minutes": 445,
+        "main_period_minutes": 451,
+        "main_start": null,
+        "main_end": null,
+        "ratios_percent": {
+          "deep": 22,
+          "light": 47,
+          "rem": 30,
+          "awake": 1
+        },
+        "ratio_denominator": "Daily metric scope. The connector supplies rounded percentages; detected naps may contribute to daily totals.",
+        "awake_minutes": 6,
+        "awake_count_over_5min": 0,
+        "nap_minutes": 0,
+        "nap_windows": [],
+        "official_sleep_hrv_ms": 39,
+        "official_sleep_hrv_normal_range_ms": [
+          38,
+          58
+        ],
+        "official_sleep_hrv_baseline_ms": 48,
+        "official_sleep_hrv_evaluation": "Normal",
+        "sleep_hrv_definition": "Official daily assessment, range and baseline from the connector.",
+        "daily_min_hr_bpm": 48,
+        "daily_average_hr_bpm": 74,
+        "resting_hr_bpm": 55,
+        "heart_rate_scope_note": "Daily HR reflects the snapshot at retrieval. Resting HR is predicted seated HR.",
+        "source": "Official COROS overview, official sleep HRV assessment, daily HR and explicitly dated resting HR for 2026-12-12. Native sleep clock labels have no supplied UTC offset.",
+        "main_window_status": "offset_unverified",
+        "main_window_wall": {
+          "start": "2026-12-12T02:29",
+          "end": "2026-12-12T10:00"
+        },
+        "main_window_reported": "02:29–10:00 (COROS clock; UTC offset unverified)",
+        "main_window_note": "The sleep overview supplies clock labels without UTC offsets. These original labels are retained, with absolute endpoints unresolved. Oura supplies explicit offsets. Compare durations while the clock basis remains unverified."
+      },
+      "self_report": {
+        "restfulness": null,
+        "morning_sleepiness": null,
+        "daytime_sleepiness": null,
+        "dream_recall": null,
+        "caffeine_mg_and_time": null,
+        "alcohol_and_time": null,
+        "naps": null,
+        "intended_bedtime": null,
+        "environment": null,
+        "stress": null,
+        "breathing_exercise": null,
+        "hydration_and_bathroom": null,
+        "illness": null
+      },
+      "story": [],
+      "plans": [],
+      "corrections": [],
+      "context": [],
+      "interpretation": [
+        "Oura returned 82, down from 83, with 7h16m30s estimated asleep and 18m30s awake in a 02:27:01–10:02:01 PST episode. COROS returned 74, with 7h25m main sleep and 6 minutes awake; native clock labels are 02:29–10:00 with UTC offset unverified.",
+        "Oura estimated 1h52m deep sleep, 1h42m REM and 3h42m30s light sleep. Timing rose from 50 to 75, total-sleep contributor fell from 85 to 74, and efficiency contributor reached 100. Estimated efficiency was 96%, with awake time still present; latency was 5m30s.",
+        "Oura average sleeping pulse rose from 54.25 to 56.875 bpm and HRV fell from 47 to 35 ms. COROS HRV fell from 53 to 39 ms, graded Normal against its 38–58 ms range and 48 ms baseline.",
+        "Oura Readiness fell from 83 to 75. The returned API contributor grades include HRV balance 34, resting heart rate 65 and recovery index 76. Temperature deviation was +0.12°C.",
+        "No additional Oura sleep detections or COROS naps were returned. Sleep quality, morning alertness, actual sleep attempt and final waking, training, meals and caffeine exposure remain unreported. December 10’s rest day is not assumed repeated."
+      ],
+      "next_focus": [],
+      "next_focus_references": [],
+      "provider_availability": {
+        "oura": "available",
+        "coros": "available"
+      }
+    },
+    {
+      "id": "2026-12-13",
+      "wake_date": "2026-12-13",
+      "timezone": "America/Los_Angeles",
+      "date_basis": "Provider wake-up date. Oura episode timestamps use PST.",
+      "status": "Oura 78 / COROS 68. Earlier recorded start, shorter sleep and lower recovery readings.",
+      "retrieved_at": "2026-12-13T17:44:14.232303+00:00",
+      "provider_retrieved_at": {
+        "oura": "2026-12-13T17:44:14.232303+00:00",
+        "coros": "2026-12-13T17:44:14.313Z"
+      },
+      "oura": {
+        "model": "Oura Ring 5",
+        "hardware_type": "or5",
+        "firmware_version": "2.2.2",
+        "algorithm_version": "v2",
+        "score_eligible": true,
+        "sleep": {
+          "average_breath": 13.0,
+          "average_heart_rate": 63.375,
+          "average_hrv": 26,
+          "awake_time": 2190,
+          "bedtime_end": "2026-12-13T09:07:01.000-08:00",
+          "bedtime_start": "2026-12-13T01:43:01.000-08:00",
+          "day": "2026-12-13",
+          "deep_sleep_duration": 5340,
+          "efficiency": 92,
+          "latency": 1020,
+          "light_sleep_duration": 15240,
+          "lowest_heart_rate": 55,
+          "rem_sleep_duration": 3870,
+          "time_in_bed": 26640,
+          "total_sleep_duration": 24450,
+          "type": "long_sleep"
+        },
+        "score": 78,
+        "contributors": {
+          "deep_sleep": 85,
+          "efficiency": 97,
+          "latency": 94,
+          "rem_sleep": 52,
+          "restfulness": 78,
+          "timing": 96,
+          "total_sleep": 68
+        },
+        "readiness_score": 60,
+        "temperature_deviation_c": -0.01,
+        "spo2_average_percent": 95.529,
+        "breathing_disturbance_index": 0,
+        "additional_sleep_episodes": [],
+        "source": "Authenticated Oura API V2 with December 12–14 date filters and pagination exhausted. Main long_sleep selected for 2026-12-13; no additional detections returned."
+      },
+      "coros": {
+        "model": "COROS PACE 4",
+        "firmware_version": null,
+        "algorithm_version": null,
+        "sleep_score": 68,
+        "daily_sleep_minutes": 421,
+        "main_sleep_minutes": 421,
+        "main_period_minutes": 435,
+        "main_start": null,
+        "main_end": null,
+        "ratios_percent": {
+          "deep": 21,
+          "light": 62,
+          "rem": 14,
+          "awake": 3
+        },
+        "ratio_denominator": "Daily metric scope. The connector supplies rounded percentages; detected naps may contribute to daily totals.",
+        "awake_minutes": 14,
+        "awake_count_over_5min": 0,
+        "nap_minutes": 0,
+        "nap_windows": [],
+        "official_sleep_hrv_ms": 32,
+        "official_sleep_hrv_normal_range_ms": [
+          37,
+          57
+        ],
+        "official_sleep_hrv_baseline_ms": 47,
+        "official_sleep_hrv_evaluation": "Below normal",
+        "sleep_hrv_definition": "Official daily assessment, range and baseline from the connector.",
+        "daily_min_hr_bpm": 51,
+        "daily_average_hr_bpm": 68,
+        "resting_hr_bpm": 60,
+        "heart_rate_scope_note": "Daily HR reflects the snapshot at retrieval. Resting HR is predicted seated HR.",
+        "source": "Official COROS overview, official sleep HRV assessment, daily HR and explicitly dated resting HR for 2026-12-13. Native sleep clock labels have no supplied UTC offset.",
+        "main_window_status": "offset_unverified",
+        "main_window_wall": {
+          "start": "2026-12-13T01:52",
+          "end": "2026-12-13T09:07"
+        },
+        "main_window_reported": "01:52–09:07 (COROS clock; UTC offset unverified)",
+        "main_window_note": "The sleep overview supplies clock labels without UTC offsets. These original labels are retained, with absolute endpoints unresolved. Oura supplies explicit offsets. Compare durations while the clock basis remains unverified."
+      },
+      "self_report": {
+        "restfulness": null,
+        "morning_sleepiness": null,
+        "daytime_sleepiness": null,
+        "dream_recall": null,
+        "caffeine_mg_and_time": null,
+        "alcohol_and_time": null,
+        "naps": null,
+        "intended_bedtime": null,
+        "environment": null,
+        "stress": null,
+        "breathing_exercise": null,
+        "hydration_and_bathroom": null,
+        "illness": null
+      },
+      "story": [],
+      "plans": [],
+      "corrections": [],
+      "context": [],
+      "interpretation": [
+        "Oura returned 78, down from 82, with 6h47m30s estimated asleep and 36m30s awake in a 01:43:01–09:07:01 PST episode. COROS returned 68, with 7h01m main sleep and 14 minutes awake; native clock labels are 01:52–09:07 with UTC offset unverified.",
+        "The Oura episode began 44 minutes earlier than December 12, but ended 55 minutes earlier. Estimated sleep fell by 29 minutes. Timing rose from 75 to 96 while total-sleep contributor fell from 74 to 68; earlier clock timing did not preserve sleep duration.",
+        "Oura estimated 1h29m deep sleep, 1h04m30s REM and 4h14m light sleep. REM fell by 37m30s, with its contributor falling 82 → 52. Deep-sleep and restfulness contributors fell 96 → 85 and 91 → 78. Estimated efficiency was 92%, with a 97-point efficiency contributor; latency was 17 minutes.",
+        "Oura average sleeping pulse rose from 56.875 to 63.375 bpm, minimum from 50 to 55 bpm, and HRV fell 35 → 26 ms. COROS official HRV fell 39 → 32 ms, now Below normal against its 37–57 ms range and 47 ms baseline.",
+        "Oura Readiness fell 75 → 60. Returned API contributor grades were resting heart rate 28, HRV balance 31 and recovery index 27. Temperature deviation was −0.01°C. These measurements identify a change, not its cause; current app and API contributor definitions may differ.",
+        "No additional Oura sleep detections or COROS naps were returned. Actual sleep attempt, final waking, night quality, morning function and evening conditions remain unreported. Prior food, caffeine and training routines are not assigned to this night without confirmation."
       ],
       "next_focus": [],
       "next_focus_references": [],

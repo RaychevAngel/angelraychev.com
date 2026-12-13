@@ -1,6 +1,6 @@
 ---
 title: "Sleep performance"
-updated: "2026-12-11"
+updated: "2026-12-13"
 ---
 
 ## The target has to survive scrutiny
@@ -16,6 +16,8 @@ A fixed wake time is not the initial goal. Clock timing, regularity and alignmen
 <span id="what-the-first-two-observations-show"></span>
 
 ## What the observations show
+
+**December 12–13 — shorter sleep and a renewed cardiac decline.** Oura returned **82 → 78**, COROS **74 → 68**. Today’s Oura main window was **01:43–09:07 PST**, with **6h47m30s estimated asleep**, including **1h04m30s REM**. Timing improved to **96**, while Readiness fell **75 → 60**, HRV **35 → 26 ms**, and average sleeping pulse rose **56.875 → 63.375 bpm**. COROS HRV fell **39 → 32 ms**, now Below normal. Actual evening conditions and experienced outcomes remain unreported; December 10’s rest day is not assumed repeated. [December 12 diary](/sleep/record/#night-2026-12-12) · [December 13 diary](/sleep/record/#night-2026-12-13) · [Curves](/sleep/charts/#night-2026-12-13)
 
 **December 11 — cardiac measures rebound, while sleep starts later.** Oura returned **83 / 8h03m estimated asleep**, with Readiness **75 → 83**. Its main window was **02:48–12:19 PST**, with **1h28m estimated awake** and timing **50**. COROS returned **86 / 8h41m asleep**, with **6 minutes awake**. Oura sleeping pulse fell **61.375 → 54.25 bpm** and HRV rose **32 → 47 ms**; COROS HRV rose **36 → 53 ms**, now Normal. The user confirms a rest day, unchanged food and coffee, and late bedtime. Awake-in-bed time around 11:33–12:19 fits COROS’s earlier ending; the separate evening doze detection is disputed. The rebound supports training/recovery as a candidate contributor, without isolating a cause. [Diary](/sleep/record/#night-2026-12-11) · [Curves](/sleep/charts/#night-2026-12-11)
 

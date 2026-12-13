@@ -4,6 +4,16 @@ import {readFileSync} from 'node:fs';
 import {stageSegments,samplePoints,linePaths,trendValue,trendPoints,stageSVG,pulseSVG,trendSVG,clock,clockWithZone,crossesClockChange} from '../src/lib/sleep-charts.mjs';
 const record=JSON.parse(readFileSync(new URL('../src/data/sleep/record.json',import.meta.url)));
 const timelines=JSON.parse(readFileSync(new URL('../src/data/sleep/timelines.json',import.meta.url)));
+test('overnight clock labels leave room for mobile text and endpoint anchors',()=>{
+ for(const timeline of timelines.entries) for(const [render,y] of [[stageSVG,202],[pulseSVG,174]]) {
+  const labels=[...render(timeline).matchAll(new RegExp(`<text x="([^"]+)" y="${y}" text-anchor="([^"]+)">([^<]+)</text>`,'g'))];
+  let right=-Infinity;
+  for(const [,x,anchor,label] of labels){
+   const width=label.length*14,left=Number(x)-(anchor==='end'?width:anchor==='middle'?width/2:0);
+   assert.ok(left>right+9,`${timeline.date}: crowded ${label}`);right=left+width;
+  }
+ }
+});
 test('repeated autumn hour retains distinct instants and PDT/PST labels',()=>{
  const before='2026-11-01T01:30:00-07:00',after='2026-11-01T01:30:00-08:00';
  assert.equal(clock(before),clock(after));

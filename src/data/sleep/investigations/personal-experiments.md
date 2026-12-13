@@ -1,13 +1,15 @@
 ---
 title: "Learning from personal experiments"
 description: "How a sleep improvement becomes a repeatable result: baselines, targets, controlled comparisons, functional outcomes and honest uncertainty."
-updated: "2026-12-11"
+updated: "2026-12-13"
 order: 4
 ---
 
 **A convincing result is a useful effect that survives repetition under described conditions.** This page connects the [targets](/sleep/targets/) and [strategy queue](/sleep/research/improvement-strategies/) to a decision: what to change, how to test it and whether to keep it. The first entry is a baseline observation; no personal intervention has yet been validated.
 
 ## The current routine proposal
+
+**December 13 — explain the new decline before assigning a cause.** Readiness is **60**, with Oura HRV **26 ms**, average sleeping pulse **63.375 bpm** and **6h47m30s** estimated asleep. COROS also reports lower HRV at **32 ms**, Below normal. The Oura episode began earlier than yesterday, but also ended earlier; timing rose to **96** while duration and REM fell. Meal timing, caffeine, training and experienced sleep for these two nights remain unreported. The December 11 rebound after a confirmed rest day remains one comparison, not an established effect. [Diary](/sleep/record/#night-2026-12-13) · [Curves](/sleep/charts/#night-2026-12-13)
 
 **December 11 — establish what happened before attributing the rebound.** Oura HRV rose **32 → 47 ms**, COROS **36 → 53 ms**, and Oura sleeping pulse fell **61.375 → 54.25 bpm**. Readiness rose to **83**, while Oura Sleep Score fell to **83** with a later **02:48–12:19 PST** main window. The user confirms taking a rest day while keeping food and coffee unchanged, and going to bed late. This makes training/recovery a useful candidate contributor to the rebound; one comparison cannot isolate causality or exclude caffeine effects. The user confirms awake-in-bed time around 11:33–12:19 and no dozing, disputing the evening detection. Exact exposure times and morning alertness remain unspecified. [Diary](/sleep/record/#night-2026-12-11) · [Curves](/sleep/charts/#night-2026-12-11)
 
