@@ -8898,28 +8898,34 @@
         "morning_sleepiness": null,
         "daytime_sleepiness": null,
         "dream_recall": null,
-        "caffeine_mg_and_time": null,
+        "caffeine_mg_and_time": "No coffee reported. The matching December 13 food log records a 330 mL Diet Coke, estimated there at about 43 mg caffeine; time not reported.",
         "alcohol_and_time": null,
         "naps": null,
-        "intended_bedtime": null,
-        "environment": null,
-        "stress": null,
+        "intended_bedtime": "Tried to sleep around 02:00–03:00; approximate range, not an exact onset.",
+        "environment": "Substantial daytime exposure to cold and wind while lightly dressed. Overnight room conditions were not reported.",
+        "stress": "Very frustrating and physically and mentally taxing day: repeated rushing, missed or cancelled plans and frustrating work.",
         "breathing_exercise": null,
         "hydration_and_bathroom": null,
         "illness": null
       },
-      "story": [],
+      "story": [
+        "I tried to sleep around 02:00–03:00 and had no coffee. It had been a very frustrating day, physically and mentally, with repeated rushing while running and cycling, missed or cancelled plans and frustrating work. I also spent a lot of time exposed to cold and wind while lightly dressed."
+      ],
       "plans": [],
       "corrections": [],
-      "context": [],
+      "context": [
+        "The user describes more than four or five occasions of hurrying during the day, including running and cycling. This is reported physical activity, not a quantified structured workout or measured training load.",
+        "The December 13 food log records one 330 mL Diet Coke, estimated there at about 43 mg caffeine. No coffee does not establish a caffeine-free day.",
+        "Exact sleep attempt, perceived onset, final waking, night quality, morning function, last-meal timing and alcohol intake remain unspecified. Daytime cold exposure is not evidence of a cold sleeping environment or illness."
+      ],
       "interpretation": [
         "Oura returned 77, down from 78, while COROS rose from 68 to 87. Oura estimated 8h36m30s asleep, up 1h49m, and COROS 8h57m, up 1h56m. The native scores remain distinct.",
-        "Oura’s main episode was 01:52:48–11:35:18 PST, with 1h06m estimated awake. COROS’s original labels are 02:29–11:35, with UTC offset unverified, and it estimated 9 minutes awake. Actual sleep attempt and final waking have not been confirmed.",
+        "Oura’s main episode was 01:52:48–11:35:18 PST, with 1h06m estimated awake. COROS’s original labels are 02:29–11:35, with UTC offset unverified, and it estimated 9 minutes awake. The user reports a broad 02:00–03:00 sleep-attempt range; final waking remains unconfirmed.",
         "Oura reported 47m30s latency, with a 20-point latency contributor, down from 94. Timing fell 96 → 51. Total-sleep contributor rose 68 → 93, deep sleep 85 → 97, REM 52 → 67, restfulness 78 → 81 and efficiency 97 → 93. Estimated efficiency was 89%; contributor grades are separate from physical percentages and durations.",
-        "Oura estimated 1h59m30s deep sleep, 1h24m REM and 5h13m light sleep. The long latency concerns the provider-selected episode beginning at 01:52:48; it is not an independently observed interval from an actual sleep attempt.",
+        "Oura estimated 1h59m30s deep sleep, 1h24m REM and 5h13m light sleep. Its 47m30s latency begins at the provider-selected 01:52:48 episode, before the broad reported 02:00–03:00 attempt range. The user has not reported how long falling asleep actually took, so that device latency remains unvalidated.",
         "Oura HRV rebounded 26 → 48 ms, while average sleeping pulse fell 63.375 → 59 bpm and the minimum 55 → 52 bpm. COROS official HRV rose 32 → 49 ms, now Normal against its 36–56 ms range and 46 ms baseline.",
         "Oura Readiness rose 60 → 74. Returned API contributor grades include resting heart rate 52, HRV balance 46 and recovery index 62. Temperature deviation rose −0.01 → +0.32°C, breathing rate was 12.375/min and estimated average oxygen saturation 95.864%, with breathing disturbance index 0. These are native wearable estimates, not a diagnosis.",
-        "No additional Oura sleep detections or COROS naps were returned. Night quality, morning function, actual attempt/waking and evening conditions remain unreported. December 12 alcohol and earlier rest-day context are not assigned to this night without confirmation. The recovery rebound does not isolate a cause."
+        "The user reports a very frustrating, physically and mentally taxing preceding day, repeated rushing while running and cycling, substantial cold and wind exposure while lightly dressed, no coffee and a 02:00–03:00 sleep attempt. These exposures are retained as context without assigning a cause to latency, HRV or temperature deviation. The food log’s Diet Coke means the day was not documented as caffeine-free. No extra sleep detections or naps were returned. Experienced night quality, morning function and exact meal/alcohol timing remain unreported."
       ],
       "next_focus": [],
       "next_focus_references": [],
