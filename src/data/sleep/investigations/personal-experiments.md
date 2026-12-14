@@ -1,13 +1,15 @@
 ---
 title: "Learning from personal experiments"
 description: "How a sleep improvement becomes a repeatable result: baselines, targets, controlled comparisons, functional outcomes and honest uncertainty."
-updated: "2026-12-13"
+updated: "2026-12-14"
 order: 4
 ---
 
 **A convincing result is a useful effect that survives repetition under described conditions.** This page connects the [targets](/sleep/targets/) and [strategy queue](/sleep/research/improvement-strategies/) to a decision: what to change, how to test it and whether to keep it. The first entry is a baseline observation; no personal intervention has yet been validated.
 
 ## The current routine proposal
+
+**December 14 — check the reported long latency against experience.** Oura estimated **47m30s latency** in a **01:53–11:35 PST** episode, with score **77**, while COROS returned **87** and original clock labels **02:29–11:35**. Estimated sleep rose to **8h36m30s / 8h57m** and HRV to **48 / 49 ms**. Oura Readiness rose to **74**, with sleeping pulse down to **59 bpm**. Actual attempt time, perceived onset, morning function and evening exposures remain unknown. The rebound is an observation, not an isolated intervention effect. [Diary](/sleep/record/#night-2026-12-14) · [Curves](/sleep/charts/#night-2026-12-14)
 
 **December 13 — explain the new decline before assigning a cause.** Readiness is **60**, with Oura HRV **26 ms**, average sleeping pulse **63.375 bpm** and **6h47m30s** estimated asleep. COROS also reports lower HRV at **32 ms**, Below normal. The Oura episode began earlier than yesterday, but also ended earlier; timing rose to **96** while duration and REM fell. The user reports bed around 02:00 both nights, waking around 10:00 and 09:00, and no late meals. A December 12 glass of alcohol matches the food record’s 8 fl oz cocktail; its recipe and timing are uncertain. Training, caffeine timing and experienced quality remain unreported. The December 11 rebound after a confirmed rest day remains one comparison, not an established effect. [Diary](/sleep/record/#night-2026-12-13) · [Curves](/sleep/charts/#night-2026-12-13)
 

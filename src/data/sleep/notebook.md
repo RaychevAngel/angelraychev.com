@@ -1,6 +1,6 @@
 ---
 title: "Sleep performance"
-updated: "2026-12-13"
+updated: "2026-12-14"
 ---
 
 ## The target has to survive scrutiny
@@ -16,6 +16,8 @@ A fixed wake time is not the initial goal. Clock timing, regularity and alignmen
 <span id="what-the-first-two-observations-show"></span>
 
 ## What the observations show
+
+**December 14 — recovery rebounds, while the devices grade sleep differently.** Oura returned **77 / 8h36m30s estimated asleep**, COROS **87 / 8h57m**. Oura’s episode was **01:53–11:35 PST**, with **47m30s latency**, a **20-point latency contributor** and timing **51**. Readiness rose **60 → 74**, HRV **26 → 48 ms**, and sleeping pulse fell **63.375 → 59 bpm**. COROS HRV rose **32 → 49 ms**, now Normal. Actual sleep attempt, experienced sleep and evening context remain unreported. [Diary](/sleep/record/#night-2026-12-14) · [Curves](/sleep/charts/#night-2026-12-14)
 
 **December 12–13 — shorter sleep and a renewed cardiac decline.** Oura returned **82 → 78**, COROS **74 → 68**. Today’s Oura main window was **01:43–09:07 PST**, with **6h47m30s estimated asleep**, including **1h04m30s REM**. Timing improved to **96**, while Readiness fell **75 → 60**, HRV **35 → 26 ms**, and average sleeping pulse rose **56.875 → 63.375 bpm**. COROS HRV fell **39 → 32 ms**, now Below normal. The user reports bed around 02:00 both nights, waking around 10:00 and 09:00, and no late meals. One glass of alcohol on December 12 matches that day’s logged 8 fl oz cocktail; its strength and timing remain uncertain. Night quality and morning alertness were not rated. No individual cause is established. [December 12 diary](/sleep/record/#night-2026-12-12) · [December 13 diary](/sleep/record/#night-2026-12-13) · [Curves](/sleep/charts/#night-2026-12-13)
 
