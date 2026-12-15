@@ -9002,7 +9002,7 @@
             "time_in_bed": 6060,
             "total_sleep_duration": 2250,
             "type": "rest",
-            "confirmation": "Unconfirmed. The user has not yet reported whether actual sleep occurred during this interval."
+            "confirmation": "The user reports no naps and a sleep attempt around 03:20. Actual sleep during this earlier rest detection is unconfirmed."
           },
           {
             "average_breath": null,
@@ -9022,7 +9022,7 @@
             "time_in_bed": 2190,
             "total_sleep_duration": 1590,
             "type": "rest",
-            "confirmation": "Unconfirmed. The user has not yet reported whether actual sleep occurred during this interval."
+            "confirmation": "The user reports no naps and a sleep attempt around 03:20. Actual sleep during this earlier rest detection is unconfirmed."
           }
         ],
         "source": "Authenticated Oura API V2 with December 15–16 date filters and pagination exhausted. Main long_sleep selected; two separate rest detections retained without merging."
@@ -9076,26 +9076,32 @@
         "dream_recall": null,
         "caffeine_mg_and_time": null,
         "alcohol_and_time": null,
-        "naps": null,
-        "intended_bedtime": null,
+        "naps": "No naps reported.",
+        "intended_bedtime": "Tried to sleep around 03:20; approximate reported time.",
         "environment": null,
         "stress": null,
         "breathing_exercise": null,
         "hydration_and_bathroom": null,
         "illness": null
       },
-      "story": [],
+      "story": [
+        "I tried to sleep around 03:20. I did not nap."
+      ],
       "plans": [],
-      "corrections": [],
-      "context": [],
+      "corrections": [
+        "The user reports no naps and an approximate 03:20 sleep attempt. Oura’s two earlier rest detections are retained as unconfirmed actual sleep; neither is added to the main-night duration."
+      ],
+      "context": [
+        "The reported approximate 03:20 attempt aligns with Oura’s selected main-episode start. Exact sleep onset and final waking, night quality, morning alertness and evening exposures remain unspecified."
+      ],
       "interpretation": [
         "Oura returned 79, up from 77, and COROS 85, down from 87. Their selected main sleep estimates were 7h33m30s and 8h32m. Oura split two earlier detections from its main long_sleep; these headline durations do not represent identical episode coverage.",
-        "Oura’s main episode was 03:20:48–11:58:48 PST, with 1h04m30s estimated awake. COROS’s original labels are 02:38–11:43, with UTC offset unverified; it estimated 33 minutes awake and one awakening over five minutes. Actual attempt, onset and final waking remain unconfirmed.",
-        "Oura separately returned type=rest at 00:39:48–02:20:48 (37m30s estimated asleep) and 02:27:18–03:03:48 (26m30s estimated asleep). Actual sleep during these intervals is unconfirmed. Neither is merged into the main curve, and the native daily score is not recalculated.",
+        "Oura’s main episode was 03:20:48–11:58:48 PST, with 1h04m30s estimated awake. COROS’s original labels are 02:38–11:43, with UTC offset unverified; it estimated 33 minutes awake and one awakening over five minutes. The user reports a sleep attempt around 03:20, matching the approximate Oura main start; exact onset and final waking remain unknown.",
+        "Oura separately returned type=rest at 00:39:48–02:20:48 (37m30s estimated asleep) and 02:27:18–03:03:48 (26m30s estimated asleep). The user reports no naps and an approximate 03:20 sleep attempt. Actual sleep in these earlier detections remains unconfirmed. Neither is merged into the main curve, and the native daily score is not recalculated.",
         "Oura estimated 2h17m30s deep sleep, 1h23m REM and 3h53m light sleep in its main episode. Deep-sleep contributor rose 97 → 99, latency 20 → 94 and restfulness 81 → 85; timing fell 51 → 39 and total sleep 93 → 78. Efficiency contributor was 90, separate from estimated efficiency 88%. The 13-minute latency concerns only the selected main episode, not the full earlier interval.",
         "Oura HRV rose 48 → 56 ms and average sleeping pulse fell 59 → 51.125 bpm, minimum 52 → 45 bpm. COROS HRV rose 49 → 56 ms, graded Normal against a 35–57 ms range and 46 ms baseline.",
         "Oura Readiness rose 74 → 84. Returned API contributor grades for resting heart rate and recovery index were both 100, while HRV balance was 37. These grades retain the API definitions and do not establish a diagnosis. Temperature deviation was +0.18°C, breathing rate 12.25/min and estimated average oxygen saturation 96.377%, with breathing disturbance index 0.",
-        "Ring configuration at retrieval reports firmware 2.2.12, compared with 2.2.2 in the previous retrieval. The update time and any effect on measurements are unknown. No COROS naps were detected. Experienced sleep and morning function, exact timing and evening exposures remain unreported; the previous day’s stress or caffeine report is not carried forward."
+        "Ring configuration at retrieval reports firmware 2.2.12, compared with 2.2.2 in the previous retrieval. The update time and any effect on measurements are unknown. No COROS naps were detected. The user reports no naps and a sleep attempt around 03:20. Experienced sleep, morning function, final waking and evening exposures remain unreported; the previous day’s stress or caffeine report is not carried forward."
       ],
       "next_focus": [],
       "next_focus_references": [],
