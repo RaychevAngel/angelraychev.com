@@ -1,13 +1,15 @@
 ---
 title: "Learning from personal experiments"
 description: "How a sleep improvement becomes a repeatable result: baselines, targets, controlled comparisons, functional outcomes and honest uncertainty."
-updated: "2026-12-14"
+updated: "2026-12-15"
 order: 4
 ---
 
 **A convincing result is a useful effect that survives repetition under described conditions.** This page connects the [targets](/sleep/targets/) and [strategy queue](/sleep/research/improvement-strategies/) to a decision: what to change, how to test it and whether to keep it. The first entry is a baseline observation; no personal intervention has yet been validated.
 
 ## The current routine proposal
+
+**December 15 — resolve the split before comparing duration.** Oura returned two rest detections before its **03:21–11:59 PST** main episode, estimating **37m30s** and **26m30s** asleep separately. COROS’s original main labels are **02:38–11:43**. Actual sleep in the earlier periods is unconfirmed. Readiness improved to **84**, HRV to **56 / 56 ms**, and Oura sleeping pulse fell to **51.125 bpm**. No current exposures or subjective outcome are supplied; the readings cannot isolate yesterday’s intervention effects. [Diary](/sleep/record/#night-2026-12-15) · [Curves](/sleep/charts/#night-2026-12-15)
 
 **December 14 — check the reported long latency against experience.** Oura estimated **47m30s latency** in a **01:53–11:35 PST** episode, with score **77**, while COROS returned **87** and original clock labels **02:29–11:35**. Estimated sleep rose to **8h36m30s / 8h57m** and HRV to **48 / 49 ms**. Oura Readiness rose to **74**, with sleeping pulse down to **59 bpm**. The user reports a broad **02:00–03:00** sleep attempt after a very frustrating, physically and mentally taxing day, with repeated rushing while running/cycling and daytime cold/wind exposure. No coffee was consumed; the matching food log records Diet Coke. Perceived onset, morning function and exact meal/alcohol timing remain unknown. The device latency starts before the reported attempt range and is not validated by this account. The recovery rebound is an observation, not an isolated intervention effect. [Diary](/sleep/record/#night-2026-12-14) · [Curves](/sleep/charts/#night-2026-12-14)
 

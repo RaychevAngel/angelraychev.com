@@ -1,6 +1,6 @@
 ---
 title: "Sleep performance"
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 
 ## The target has to survive scrutiny
@@ -16,6 +16,8 @@ A fixed wake time is not the initial goal. Clock timing, regularity and alignmen
 <span id="what-the-first-two-observations-show"></span>
 
 ## What the observations show
+
+**December 15 — recovery improves, with different episode coverage.** Oura returned **79 / 7h33m30s main sleep**, COROS **85 / 8h32m**. Oura’s main window was **03:21–11:59 PST**; two earlier rest detections remain separate and unconfirmed. Readiness rose **74 → 84**, HRV **48 → 56 ms**, and sleeping pulse fell **59 → 51.125 bpm**. COROS HRV rose to **56 ms**, Normal. Actual sleep timing and experience are needed before interpreting the split as real wakefulness or missed sleep. [Diary](/sleep/record/#night-2026-12-15) · [Curves](/sleep/charts/#night-2026-12-15)
 
 **December 14 — recovery rebounds, while the devices grade sleep differently.** Oura returned **77 / 8h36m30s estimated asleep**, COROS **87 / 8h57m**. Oura’s episode was **01:53–11:35 PST**, with **47m30s latency**, a **20-point latency contributor** and timing **51**. Readiness rose **60 → 74**, HRV **26 → 48 ms**, and sleeping pulse fell **63.375 → 59 bpm**. COROS HRV rose **32 → 49 ms**, now Normal. The user reports trying to sleep around **02:00–03:00**, no coffee, and a very frustrating day with repeated rushing while running/cycling and substantial daytime cold/wind exposure. The matching food log includes a Diet Coke, so no coffee is not a caffeine-free-day claim. Perceived onset and night/morning quality remain unreported; the latency estimate is not independently confirmed. [Diary](/sleep/record/#night-2026-12-14) · [Curves](/sleep/charts/#night-2026-12-14)
 
